@@ -1915,9 +1915,7 @@
         "exit_ts": "2026-11-20 16:57 CET"
       }
     ],
-    "cooldowns": {
-      "XSGI.MI": "2026-11-22"
-    }
+    "cooldowns": {}
   },
   "difesa": {
     "positions": [],
@@ -5193,11 +5191,7 @@
         "exit_ts": "2026-11-20 00:26 CET"
       }
     ],
-    "cooldowns": {
-      "WCBR.MI": "2026-11-22",
-      "ISPY.MI": "2026-11-22",
-      "BUG.MI": "2026-11-22"
-    }
+    "cooldowns": {}
   },
   "energia": {
     "positions": [],
@@ -22449,9 +22443,7 @@
         "exit_ts": "2026-11-19 17:25 CET"
       }
     ],
-    "cooldowns": {
-      "INFR.MI": "2026-11-21"
-    }
+    "cooldowns": {}
   },
   "risorse": {
     "positions": [],
@@ -27417,7 +27409,7 @@
         "stop_loss": 7.864,
         "trailing_stop": 8.178,
         "current_gain_pct": 3.8,
-        "days_held": 14,
+        "days_held": 17,
         "pre_alert": false,
         "target_hit": false,
         "score": 48.9,
@@ -27480,7 +27472,51 @@
         "warning": null,
         "kama": 8.168,
         "k_pct": 1.03,
-        "weight_pct": 100.0
+        "weight_pct": 55.1
+      },
+      {
+        "ticker": "SNSR.MI",
+        "name": "Global X Internet of Things ETF",
+        "entry_date": "2026-11-23",
+        "entry_ts": "2026-11-23 20:03 CET",
+        "entry_price": 15.968,
+        "current_price": 15.968,
+        "target_price": 17.086,
+        "stop_loss": 15.799,
+        "trailing_stop": 15.799,
+        "current_gain_pct": 0.0,
+        "days_held": 0,
+        "pre_alert": false,
+        "target_hit": false,
+        "score": 39.9,
+        "er": 1.0,
+        "current_level": "BUY1",
+        "buy_level": "BUY1",
+        "level_ts": "2026-11-23 20:03 CET",
+        "peak_score": 39.9,
+        "days_in_buy1": 1,
+        "trend": "GRIGIO",
+        "sar_bullish": true,
+        "vortex_bullish": true,
+        "rvi_bullish": true,
+        "perf7": 1.62,
+        "perf30": -8.38,
+        "stress_flags": [],
+        "stress_score": 0,
+        "events": [
+          {
+            "ts": "2026-11-23 20:03 CET",
+            "level": "BUY1",
+            "reason": "KAMA cross\u22645 barre \u00b7 ER 1.00>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
+            "size_pct": 35,
+            "score": 39.9,
+            "er": 1.0
+          }
+        ],
+        "warning": null,
+        "kama": 15.84,
+        "k_pct": 0.81,
+        "weight_pct": 44.9
       }
     ],
     "history": [
@@ -35867,9 +35903,7 @@
         "exit_ts": "2026-11-19 17:25 CET"
       }
     ],
-    "cooldowns": {
-      "ESPO.MI": "2026-11-21"
-    }
+    "cooldowns": {}
   },
   "acqua": {
     "positions": [],
@@ -38951,9 +38985,7 @@
         "exit_ts": "2026-11-19 17:25 CET"
       }
     ],
-    "cooldowns": {
-      "AQWA.MI": "2026-11-21"
-    }
+    "cooldowns": {}
   },
   "semiconduttori": {
     "positions": [],
@@ -41434,7 +41466,7 @@
         "perf7": 4.86,
         "perf30": 3.8,
         "warning": "Dati non disponibili",
-        "weight_pct": 48.8
+        "weight_pct": 50.8
       },
       {
         "ticker": "FAMWCS.MI",
@@ -41442,16 +41474,16 @@
         "entry_date": "2026-10-13",
         "entry_ts": "2026-10-13 16:53 CET",
         "entry_price": 105.31,
-        "current_price": 115.21,
+        "current_price": 115.2,
         "target_price": 112.682,
         "stop_loss": 104.049,
         "trailing_stop": 115.754,
-        "current_gain_pct": 9.4,
-        "days_held": 38,
+        "current_gain_pct": 9.39,
+        "days_held": 41,
         "pre_alert": false,
         "target_hit": true,
-        "score": 25.0,
-        "er": 0.2308,
+        "score": 22.9,
+        "er": 0.2295,
         "current_level": "EXIT2",
         "buy_level": "EXIT2",
         "level_ts": "2026-11-05 16:15 CET",
@@ -41461,14 +41493,14 @@
         "sar_bullish": false,
         "vortex_bullish": true,
         "rvi_bullish": false,
-        "perf7": 1.34,
-        "perf30": 11.49,
+        "perf7": 0.33,
+        "perf30": 10.52,
         "stress_flags": [
           "KAMA rotta",
           "SAR bear",
           "AO calante",
           "ER<0.4",
-          "Score -29pt dal picco"
+          "Score -31pt dal picco"
         ],
         "stress_score": 5,
         "events": [
@@ -41554,9 +41586,9 @@
           }
         ],
         "warning": null,
-        "kama": 115.347,
+        "kama": 115.334,
         "k_pct": -0.12,
-        "weight_pct": 24.9
+        "weight_pct": 23.7
       },
       {
         "ticker": "HERU.MI",
@@ -41569,26 +41601,26 @@
         "stop_loss": 12.288,
         "trailing_stop": 12.298,
         "current_gain_pct": -1.11,
-        "days_held": 2,
+        "days_held": 5,
         "pre_alert": false,
         "target_hit": false,
-        "score": 26.5,
+        "score": 24.6,
         "er": 0.4545,
-        "current_level": "BUY1",
-        "buy_level": "BUY1",
-        "level_ts": "2026-11-19 17:25 CET",
+        "current_level": "EXIT1",
+        "buy_level": "EXIT1",
+        "level_ts": "2026-11-23 20:04 CET",
         "peak_score": 48.2,
-        "days_in_buy1": 4,
+        "days_in_buy1": 5,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
         "rvi_bullish": false,
-        "perf7": 0.64,
+        "perf7": -0.28,
         "perf30": 6.22,
         "stress_flags": [
           "KAMA rotta",
           "AO calante",
-          "Score -22pt dal picco"
+          "Score -24pt dal picco"
         ],
         "stress_score": 3,
         "events": [
@@ -41607,12 +41639,20 @@
             "size_pct": 75,
             "score": 27.5,
             "er": 0.5
+          },
+          {
+            "ts": "2026-11-23 20:04 CET",
+            "level": "EXIT1",
+            "reason": "AO in calo 3+ sessioni",
+            "size_pct": 40,
+            "score": 24.6,
+            "er": 0.45
           }
         ],
         "warning": null,
-        "kama": 12.397,
-        "k_pct": -0.88,
-        "weight_pct": 26.4
+        "kama": 12.393,
+        "k_pct": -0.85,
+        "weight_pct": 25.5
       }
     ],
     "history": [
