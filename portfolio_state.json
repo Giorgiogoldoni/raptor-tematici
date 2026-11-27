@@ -10223,27 +10223,27 @@
         "entry_date": "2026-11-25",
         "entry_ts": "2026-11-25 18:51 CET",
         "entry_price": 23.785,
-        "current_price": 24.28,
+        "current_price": 24.34,
         "target_price": 25.45,
         "stop_loss": 23.136,
-        "trailing_stop": 23.62,
-        "current_gain_pct": 2.08,
-        "days_held": 1,
+        "trailing_stop": 23.686,
+        "current_gain_pct": 2.33,
+        "days_held": 2,
         "pre_alert": false,
         "target_hit": false,
-        "score": 22.0,
-        "er": 0.1332,
+        "score": 22.9,
+        "er": 0.0157,
         "current_level": "EXIT2",
         "buy_level": "EXIT2",
         "level_ts": "2026-11-26 18:36 CET",
-        "peak_score": 22.0,
+        "peak_score": 22.9,
         "days_in_buy1": 2,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
         "rvi_bullish": true,
-        "perf7": 3.01,
-        "perf30": -4.78,
+        "perf7": 3.16,
+        "perf30": -1.95,
         "stress_flags": [
           "AO negativo",
           "ER<0.4"
@@ -10268,8 +10268,8 @@
           }
         ],
         "warning": null,
-        "kama": 23.586,
-        "k_pct": 2.94,
+        "kama": 23.802,
+        "k_pct": 2.26,
         "weight_pct": 100.0
       }
     ],
@@ -27460,16 +27460,16 @@
         "entry_date": "2026-11-06",
         "entry_ts": "2026-11-06 15:51 CET",
         "entry_price": 7.95,
-        "current_price": 8.95,
+        "current_price": 8.918,
         "target_price": 8.507,
         "stop_loss": 7.864,
         "trailing_stop": 8.772,
-        "current_gain_pct": 12.58,
-        "days_held": 20,
+        "current_gain_pct": 12.18,
+        "days_held": 21,
         "pre_alert": false,
         "target_hit": true,
-        "score": 51.7,
-        "er": 0.8178,
+        "score": 50.6,
+        "er": 0.7242,
         "current_level": "BUY2",
         "buy_level": "BUY2",
         "level_ts": "2026-11-25 18:52 CET",
@@ -27479,8 +27479,8 @@
         "sar_bullish": true,
         "vortex_bullish": true,
         "rvi_bullish": false,
-        "perf7": 10.17,
-        "perf30": 22.64,
+        "perf7": 9.77,
+        "perf30": 22.2,
         "stress_flags": [],
         "stress_score": 0,
         "events": [
@@ -27542,8 +27542,8 @@
           }
         ],
         "warning": null,
-        "kama": 8.509,
-        "k_pct": 5.18,
+        "kama": 8.607,
+        "k_pct": 3.61,
         "weight_pct": 100.0
       }
     ],
@@ -41552,127 +41552,7 @@
         "perf7": 4.86,
         "perf30": 3.8,
         "warning": "Dati non disponibili",
-        "weight_pct": 64.8
-      },
-      {
-        "ticker": "FAMWCS.MI",
-        "name": "Fineco AM MSCI World Consumer Staples UCITS ETF",
-        "entry_date": "2026-10-13",
-        "entry_ts": "2026-10-13 16:53 CET",
-        "entry_price": 105.31,
-        "current_price": 117.36,
-        "target_price": 112.682,
-        "stop_loss": 104.049,
-        "trailing_stop": 115.754,
-        "current_gain_pct": 11.44,
-        "days_held": 44,
-        "pre_alert": false,
-        "target_hit": true,
-        "score": 26.6,
-        "er": 0.254,
-        "current_level": "EXIT2",
-        "buy_level": "EXIT2",
-        "level_ts": "2026-11-05 16:15 CET",
-        "peak_score": 53.6,
-        "days_in_buy1": 7,
-        "trend": "VERDE",
-        "sar_bullish": false,
-        "vortex_bullish": false,
-        "rvi_bullish": true,
-        "perf7": 0.93,
-        "perf30": 8.44,
-        "stress_flags": [
-          "SAR bear",
-          "ER<0.4",
-          "Score -27pt dal picco"
-        ],
-        "stress_score": 3,
-        "events": [
-          {
-            "ts": "2026-10-13 16:53 CET",
-            "level": "BUY1",
-            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.57>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
-            "size_pct": 35,
-            "score": 43.2,
-            "er": 0.57
-          },
-          {
-            "ts": "2026-10-14 14:44 CET",
-            "level": "BUY2",
-            "reason": "Score 45.0\u226545 \u00b7 AO>0 \u00b7 ER 0.61\u22650.5 \u00b7 SAR bull",
-            "size_pct": 70,
-            "score": 45.0,
-            "er": 0.61
-          },
-          {
-            "ts": "2026-10-22 14:50 CET",
-            "level": "DOWNGRADE_BUY1",
-            "reason": "BUY2\u2192BUY1: Score 44.1<45",
-            "size_pct": 75,
-            "score": 44.1,
-            "er": 0.87
-          },
-          {
-            "ts": "2026-10-22 19:53 CET",
-            "level": "BUY2",
-            "reason": "Score 50.2\u226545 \u00b7 AO>0 \u00b7 ER 0.94\u22650.5 \u00b7 SAR bull",
-            "size_pct": 70,
-            "score": 50.2,
-            "er": 0.94
-          },
-          {
-            "ts": "2026-10-23 19:47 CET",
-            "level": "DOWNGRADE_BUY1",
-            "reason": "BUY2\u2192BUY1: Score 44.6<45",
-            "size_pct": 75,
-            "score": 44.6,
-            "er": 0.79
-          },
-          {
-            "ts": "2026-10-28 14:54 CET",
-            "level": "EXIT2",
-            "reason": "Score -32pt (54\u219222) \u00b7 ER 0.23<0.4",
-            "size_pct": 75,
-            "score": 21.8,
-            "er": 0.23
-          },
-          {
-            "ts": "2026-11-02 17:58 CET",
-            "level": "EXIT1",
-            "reason": "AO in calo 3+ sessioni",
-            "size_pct": 40,
-            "score": 27.8,
-            "er": 0.4
-          },
-          {
-            "ts": "2026-11-03 00:49 CET",
-            "level": "EXIT2",
-            "reason": "Score -24pt (54\u219230) \u00b7 ER 0.32<0.4",
-            "size_pct": 75,
-            "score": 29.8,
-            "er": 0.32
-          },
-          {
-            "ts": "2026-11-04 22:45 CET",
-            "level": "BUY1",
-            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.44>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
-            "size_pct": 35,
-            "score": 36.3,
-            "er": 0.44
-          },
-          {
-            "ts": "2026-11-05 16:15 CET",
-            "level": "EXIT2",
-            "reason": "Score -12pt (54\u219241) \u00b7 ER 0.35<0.4",
-            "size_pct": 75,
-            "score": 41.3,
-            "er": 0.35
-          }
-        ],
-        "warning": null,
-        "kama": 116.316,
-        "k_pct": 0.9,
-        "weight_pct": 35.2
+        "weight_pct": 100.0
       }
     ],
     "history": [
@@ -45494,8 +45374,144 @@
         "final_gain_pct": -4.97,
         "exit_date": "2026-11-24",
         "exit_ts": "2026-11-24 19:43 CET"
+      },
+      {
+        "ticker": "FAMWCS.MI",
+        "name": "Fineco AM MSCI World Consumer Staples UCITS ETF",
+        "entry_date": "2026-10-13",
+        "entry_ts": "2026-10-13 16:53 CET",
+        "entry_price": 105.31,
+        "current_price": 117.36,
+        "target_price": 112.682,
+        "stop_loss": 104.049,
+        "trailing_stop": 115.754,
+        "current_gain_pct": 11.44,
+        "days_held": 44,
+        "pre_alert": false,
+        "target_hit": true,
+        "score": 26.6,
+        "er": 0.254,
+        "current_level": "EXIT2",
+        "buy_level": "EXIT2",
+        "level_ts": "2026-11-05 16:15 CET",
+        "peak_score": 53.6,
+        "days_in_buy1": 7,
+        "trend": "VERDE",
+        "sar_bullish": false,
+        "vortex_bullish": false,
+        "rvi_bullish": true,
+        "perf7": 0.93,
+        "perf30": 8.44,
+        "stress_flags": [
+          "SAR bear",
+          "ER<0.4",
+          "Score -27pt dal picco"
+        ],
+        "stress_score": 3,
+        "events": [
+          {
+            "ts": "2026-10-13 16:53 CET",
+            "level": "BUY1",
+            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.57>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
+            "size_pct": 35,
+            "score": 43.2,
+            "er": 0.57
+          },
+          {
+            "ts": "2026-10-14 14:44 CET",
+            "level": "BUY2",
+            "reason": "Score 45.0\u226545 \u00b7 AO>0 \u00b7 ER 0.61\u22650.5 \u00b7 SAR bull",
+            "size_pct": 70,
+            "score": 45.0,
+            "er": 0.61
+          },
+          {
+            "ts": "2026-10-22 14:50 CET",
+            "level": "DOWNGRADE_BUY1",
+            "reason": "BUY2\u2192BUY1: Score 44.1<45",
+            "size_pct": 75,
+            "score": 44.1,
+            "er": 0.87
+          },
+          {
+            "ts": "2026-10-22 19:53 CET",
+            "level": "BUY2",
+            "reason": "Score 50.2\u226545 \u00b7 AO>0 \u00b7 ER 0.94\u22650.5 \u00b7 SAR bull",
+            "size_pct": 70,
+            "score": 50.2,
+            "er": 0.94
+          },
+          {
+            "ts": "2026-10-23 19:47 CET",
+            "level": "DOWNGRADE_BUY1",
+            "reason": "BUY2\u2192BUY1: Score 44.6<45",
+            "size_pct": 75,
+            "score": 44.6,
+            "er": 0.79
+          },
+          {
+            "ts": "2026-10-28 14:54 CET",
+            "level": "EXIT2",
+            "reason": "Score -32pt (54\u219222) \u00b7 ER 0.23<0.4",
+            "size_pct": 75,
+            "score": 21.8,
+            "er": 0.23
+          },
+          {
+            "ts": "2026-11-02 17:58 CET",
+            "level": "EXIT1",
+            "reason": "AO in calo 3+ sessioni",
+            "size_pct": 40,
+            "score": 27.8,
+            "er": 0.4
+          },
+          {
+            "ts": "2026-11-03 00:49 CET",
+            "level": "EXIT2",
+            "reason": "Score -24pt (54\u219230) \u00b7 ER 0.32<0.4",
+            "size_pct": 75,
+            "score": 29.8,
+            "er": 0.32
+          },
+          {
+            "ts": "2026-11-04 22:45 CET",
+            "level": "BUY1",
+            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.44>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
+            "size_pct": 35,
+            "score": 36.3,
+            "er": 0.44
+          },
+          {
+            "ts": "2026-11-05 16:15 CET",
+            "level": "EXIT2",
+            "reason": "Score -12pt (54\u219241) \u00b7 ER 0.35<0.4",
+            "size_pct": 75,
+            "score": 41.3,
+            "er": 0.35
+          },
+          {
+            "ts": "2026-11-27 18:18 CET",
+            "level": "EXIT3",
+            "reason": "Score 16.6<18 soglia EXIT2",
+            "size_pct": 100,
+            "score": 16.6,
+            "er": 0.1
+          }
+        ],
+        "warning": null,
+        "kama": 116.316,
+        "k_pct": 0.9,
+        "weight_pct": 35.2,
+        "exit_level": "EXIT3",
+        "exit_reason": "Score 16.6<18 soglia EXIT2",
+        "exit_price": 116.95,
+        "final_gain_pct": 11.05,
+        "exit_date": "2026-11-27",
+        "exit_ts": "2026-11-27 18:18 CET"
       }
     ],
-    "cooldowns": {}
+    "cooldowns": {
+      "FAMWCS.MI": "2026-11-29"
+    }
   }
 }
