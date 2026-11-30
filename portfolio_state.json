@@ -10223,27 +10223,27 @@
         "entry_date": "2026-11-25",
         "entry_ts": "2026-11-25 18:51 CET",
         "entry_price": 23.785,
-        "current_price": 24.34,
+        "current_price": 24.695,
         "target_price": 25.45,
         "stop_loss": 23.136,
-        "trailing_stop": 23.686,
-        "current_gain_pct": 2.33,
-        "days_held": 2,
+        "trailing_stop": 24.024,
+        "current_gain_pct": 3.83,
+        "days_held": 5,
         "pre_alert": false,
         "target_hit": false,
-        "score": 22.9,
-        "er": 0.0157,
+        "score": 28.8,
+        "er": 0.0993,
         "current_level": "EXIT2",
         "buy_level": "EXIT2",
         "level_ts": "2026-11-26 18:36 CET",
-        "peak_score": 22.9,
+        "peak_score": 28.8,
         "days_in_buy1": 2,
-        "trend": "GRIGIO",
+        "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
-        "rvi_bullish": true,
-        "perf7": 3.16,
-        "perf30": -1.95,
+        "rvi_bullish": false,
+        "perf7": 5.15,
+        "perf30": -1.63,
         "stress_flags": [
           "AO negativo",
           "ER<0.4"
@@ -10268,8 +10268,8 @@
           }
         ],
         "warning": null,
-        "kama": 23.802,
-        "k_pct": 2.26,
+        "kama": 24.009,
+        "k_pct": 2.86,
         "weight_pct": 100.0
       }
     ],
@@ -16712,7 +16712,52 @@
     "cooldowns": {}
   },
   "mobilita": {
-    "positions": [],
+    "positions": [
+      {
+        "ticker": "EMOVJ.MI",
+        "name": "Amundi Future Mobility JPY Hedged",
+        "entry_date": "2026-11-30",
+        "entry_ts": "2026-11-30 21:01 CET",
+        "entry_price": 10518.09,
+        "current_price": 10518.09,
+        "target_price": 11254.356,
+        "stop_loss": 10229.67,
+        "trailing_stop": 10229.67,
+        "current_gain_pct": 0.0,
+        "days_held": 0,
+        "pre_alert": false,
+        "target_hit": false,
+        "score": 8.6,
+        "er": 0.5376,
+        "current_level": "BUY1",
+        "buy_level": "BUY1",
+        "level_ts": "2026-11-30 21:01 CET",
+        "peak_score": 8.6,
+        "days_in_buy1": 1,
+        "trend": "ROSSO",
+        "sar_bullish": true,
+        "vortex_bullish": false,
+        "rvi_bullish": false,
+        "perf7": -0.71,
+        "perf30": -17.61,
+        "stress_flags": [],
+        "stress_score": 0,
+        "events": [
+          {
+            "ts": "2026-11-30 21:01 CET",
+            "level": "BUY1",
+            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.54>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
+            "size_pct": 35,
+            "score": 8.6,
+            "er": 0.54
+          }
+        ],
+        "warning": null,
+        "kama": 10013.159,
+        "k_pct": 5.04,
+        "weight_pct": 100.0
+      }
+    ],
     "history": [
       {
         "ticker": "EMOVE.MI",
@@ -27460,16 +27505,16 @@
         "entry_date": "2026-11-06",
         "entry_ts": "2026-11-06 15:51 CET",
         "entry_price": 7.95,
-        "current_price": 8.918,
+        "current_price": 9.112,
         "target_price": 8.507,
         "stop_loss": 7.864,
-        "trailing_stop": 8.772,
-        "current_gain_pct": 12.18,
-        "days_held": 21,
+        "trailing_stop": 8.936,
+        "current_gain_pct": 14.62,
+        "days_held": 24,
         "pre_alert": false,
         "target_hit": true,
-        "score": 50.6,
-        "er": 0.7242,
+        "score": 51.0,
+        "er": 0.7657,
         "current_level": "BUY2",
         "buy_level": "BUY2",
         "level_ts": "2026-11-25 18:52 CET",
@@ -27479,8 +27524,8 @@
         "sar_bullish": true,
         "vortex_bullish": true,
         "rvi_bullish": false,
-        "perf7": 9.77,
-        "perf30": 22.2,
+        "perf7": 12.16,
+        "perf30": 24.86,
         "stress_flags": [],
         "stress_score": 0,
         "events": [
@@ -27542,8 +27587,8 @@
           }
         ],
         "warning": null,
-        "kama": 8.607,
-        "k_pct": 3.61,
+        "kama": 8.743,
+        "k_pct": 4.22,
         "weight_pct": 100.0
       }
     ],
@@ -41552,7 +41597,51 @@
         "perf7": 4.86,
         "perf30": 3.8,
         "warning": "Dati non disponibili",
-        "weight_pct": 100.0
+        "weight_pct": 85.2
+      },
+      {
+        "ticker": "MLPS.MI",
+        "name": "Global X MLP ETF",
+        "entry_date": "2026-11-30",
+        "entry_ts": "2026-11-30 21:02 CET",
+        "entry_price": 139.11,
+        "current_price": 139.11,
+        "target_price": 148.848,
+        "stop_loss": 136.982,
+        "trailing_stop": 136.982,
+        "current_gain_pct": 0.0,
+        "days_held": 0,
+        "pre_alert": false,
+        "target_hit": false,
+        "score": 8.5,
+        "er": 0.3863,
+        "current_level": "BUY1",
+        "buy_level": "BUY1",
+        "level_ts": "2026-11-30 21:02 CET",
+        "peak_score": 8.5,
+        "days_in_buy1": 1,
+        "trend": "ROSSO",
+        "sar_bullish": true,
+        "vortex_bullish": false,
+        "rvi_bullish": false,
+        "perf7": 0.09,
+        "perf30": -5.12,
+        "stress_flags": [],
+        "stress_score": 0,
+        "events": [
+          {
+            "ts": "2026-11-30 21:02 CET",
+            "level": "BUY1",
+            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.39>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
+            "size_pct": 35,
+            "score": 8.5,
+            "er": 0.39
+          }
+        ],
+        "warning": null,
+        "kama": 137.043,
+        "k_pct": 1.51,
+        "weight_pct": 14.8
       }
     ],
     "history": [
@@ -45510,8 +45599,6 @@
         "exit_ts": "2026-11-27 18:18 CET"
       }
     ],
-    "cooldowns": {
-      "FAMWCS.MI": "2026-11-29"
-    }
+    "cooldowns": {}
   }
 }
