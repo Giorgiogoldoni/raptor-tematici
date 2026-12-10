@@ -62,7 +62,7 @@
         "stop_loss": 74.547,
         "trailing_stop": 74.708,
         "current_gain_pct": -1.34,
-        "days_held": 6,
+        "days_held": 8,
         "pre_alert": false,
         "target_hit": false,
         "score": 28.3,
@@ -71,7 +71,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-07 21:36 CET",
         "peak_score": 51.7,
-        "days_in_buy1": 3,
+        "days_in_buy1": 4,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -1994,7 +1994,7 @@
         "stop_loss": 25.075,
         "trailing_stop": 25.785,
         "current_gain_pct": 2.66,
-        "days_held": 6,
+        "days_held": 8,
         "pre_alert": false,
         "target_hit": false,
         "score": 50.1,
@@ -2038,7 +2038,7 @@
         "stop_loss": 51.448,
         "trailing_stop": 53.047,
         "current_gain_pct": 2.8,
-        "days_held": 6,
+        "days_held": 8,
         "pre_alert": false,
         "target_hit": false,
         "score": 50.8,
@@ -2114,7 +2114,7 @@
         "stop_loss": 30.685,
         "trailing_stop": 32.021,
         "current_gain_pct": 3.98,
-        "days_held": 6,
+        "days_held": 8,
         "pre_alert": false,
         "target_hit": false,
         "score": 53.0,
@@ -5451,7 +5451,7 @@
         "stop_loss": 8.452,
         "trailing_stop": 8.455,
         "current_gain_pct": -0.49,
-        "days_held": 5,
+        "days_held": 7,
         "pre_alert": false,
         "target_hit": false,
         "score": 35.1,
@@ -5460,7 +5460,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-08 20:23 CET",
         "peak_score": 50.1,
-        "days_in_buy1": 2,
+        "days_in_buy1": 3,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": false,
@@ -5493,7 +5493,7 @@
         "warning": null,
         "kama": 8.494,
         "k_pct": -0.03,
-        "weight_pct": 61.0
+        "weight_pct": 59.9
       },
       {
         "ticker": "REUS.MI",
@@ -5506,27 +5506,28 @@
         "stop_loss": 25.699,
         "trailing_stop": 25.699,
         "current_gain_pct": -0.89,
-        "days_held": 5,
+        "days_held": 7,
         "pre_alert": false,
         "target_hit": false,
-        "score": 22.4,
-        "er": 0.4416,
+        "score": 23.5,
+        "er": 0.5106,
         "current_level": "BUY1",
         "buy_level": "BUY1",
         "level_ts": "2026-12-04 16:48 CET",
         "peak_score": 43.0,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
         "rvi_bullish": false,
-        "perf7": 0.14,
-        "perf30": 0.94,
+        "perf7": -0.12,
+        "perf30": 2.11,
         "stress_flags": [
           "KAMA rotta",
-          "Score -21pt dal picco"
+          "AO calante",
+          "Score -20pt dal picco"
         ],
-        "stress_score": 2,
+        "stress_score": 3,
         "events": [
           {
             "ts": "2026-12-04 16:48 CET",
@@ -5538,9 +5539,9 @@
           }
         ],
         "warning": null,
-        "kama": 25.856,
-        "k_pct": -0.66,
-        "weight_pct": 39.0
+        "kama": 25.816,
+        "k_pct": -0.51,
+        "weight_pct": 40.1
       }
     ],
     "history": [
@@ -10644,7 +10645,7 @@
         "stop_loss": 23.136,
         "trailing_stop": 25.072,
         "current_gain_pct": 7.21,
-        "days_held": 14,
+        "days_held": 16,
         "pre_alert": false,
         "target_hit": true,
         "score": 33.3,
@@ -10698,7 +10699,7 @@
         "stop_loss": 41.938,
         "trailing_stop": 41.938,
         "current_gain_pct": -1.81,
-        "days_held": 6,
+        "days_held": 8,
         "pre_alert": false,
         "target_hit": false,
         "score": 32.4,
@@ -10707,7 +10708,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-08 20:23 CET",
         "peak_score": 50.9,
-        "days_in_buy1": 2,
+        "days_in_buy1": 3,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -10752,7 +10753,7 @@
         "stop_loss": 14.277,
         "trailing_stop": 14.545,
         "current_gain_pct": -0.71,
-        "days_held": 6,
+        "days_held": 8,
         "pre_alert": false,
         "target_hit": false,
         "score": 22.8,
@@ -14720,7 +14721,7 @@
         "stop_loss": 151.708,
         "trailing_stop": 153.339,
         "current_gain_pct": -0.38,
-        "days_held": 5,
+        "days_held": 7,
         "pre_alert": false,
         "target_hit": false,
         "score": 36.0,
@@ -14729,7 +14730,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-04 16:48 CET",
         "peak_score": 40.4,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -17303,7 +17304,7 @@
         "stop_loss": 90.984,
         "trailing_stop": 90.984,
         "current_gain_pct": 0.0,
-        "days_held": 0,
+        "days_held": 2,
         "pre_alert": false,
         "target_hit": false,
         "score": 49.9,
@@ -19158,7 +19159,7 @@
         "stop_loss": 36.122,
         "trailing_stop": 36.323,
         "current_gain_pct": -1.73,
-        "days_held": 6,
+        "days_held": 8,
         "pre_alert": false,
         "target_hit": false,
         "score": 24.0,
@@ -19222,7 +19223,7 @@
         "stop_loss": 331.054,
         "trailing_stop": 331.48,
         "current_gain_pct": -0.22,
-        "days_held": 5,
+        "days_held": 7,
         "pre_alert": false,
         "target_hit": false,
         "score": 33.3,
@@ -19231,7 +19232,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-08 20:23 CET",
         "peak_score": 48.4,
-        "days_in_buy1": 2,
+        "days_in_buy1": 3,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -19276,7 +19277,7 @@
         "stop_loss": 9.367,
         "trailing_stop": 9.413,
         "current_gain_pct": -0.32,
-        "days_held": 5,
+        "days_held": 7,
         "pre_alert": false,
         "target_hit": false,
         "score": 41.5,
@@ -19285,7 +19286,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-05 00:02 CET",
         "peak_score": 45.2,
-        "days_in_buy1": 4,
+        "days_in_buy1": 5,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -23367,7 +23368,7 @@
         "stop_loss": 19.746,
         "trailing_stop": 20.012,
         "current_gain_pct": -0.01,
-        "days_held": 5,
+        "days_held": 7,
         "pre_alert": false,
         "target_hit": false,
         "score": 22.0,
@@ -23431,7 +23432,7 @@
         "stop_loss": 26.139,
         "trailing_stop": 26.275,
         "current_gain_pct": -0.55,
-        "days_held": 5,
+        "days_held": 7,
         "pre_alert": false,
         "target_hit": false,
         "score": 28.3,
@@ -23440,7 +23441,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-08 20:23 CET",
         "peak_score": 48.3,
-        "days_in_buy1": 2,
+        "days_in_buy1": 3,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -23495,7 +23496,7 @@
         "stop_loss": 78.732,
         "trailing_stop": 79.253,
         "current_gain_pct": 0.45,
-        "days_held": 1,
+        "days_held": 3,
         "pre_alert": false,
         "target_hit": false,
         "score": 49.1,
@@ -28557,7 +28558,7 @@
         "stop_loss": 7.864,
         "trailing_stop": 9.018,
         "current_gain_pct": 15.4,
-        "days_held": 33,
+        "days_held": 35,
         "pre_alert": false,
         "target_hit": true,
         "score": 24.0,
@@ -28655,7 +28656,7 @@
         "warning": null,
         "kama": 8.993,
         "k_pct": 2.01,
-        "weight_pct": 29.7
+        "weight_pct": 30.4
       },
       {
         "ticker": "DPAY.MI",
@@ -28666,26 +28667,26 @@
         "current_price": 6.864,
         "target_price": 7.344,
         "stop_loss": 6.784,
-        "trailing_stop": 6.805,
+        "trailing_stop": 6.809,
         "current_gain_pct": 0.0,
-        "days_held": 5,
+        "days_held": 7,
         "pre_alert": false,
         "target_hit": false,
-        "score": 31.3,
-        "er": 0.7561,
+        "score": 29.3,
+        "er": 0.791,
         "current_level": "BUY1",
         "buy_level": "BUY1",
         "level_ts": "2026-12-04 07:57 CET",
         "peak_score": 42.0,
-        "days_in_buy1": 6,
+        "days_in_buy1": 7,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
-        "rvi_bullish": true,
-        "perf7": 0.28,
-        "perf30": 4.92,
+        "rvi_bullish": false,
+        "perf7": 0.9,
+        "perf30": 5.24,
         "stress_flags": [
-          "Score -11pt dal picco"
+          "Score -13pt dal picco"
         ],
         "stress_score": 1,
         "events": [
@@ -28700,8 +28701,8 @@
         ],
         "warning": null,
         "kama": 6.821,
-        "k_pct": 0.63,
-        "weight_pct": 38.7
+        "k_pct": 0.62,
+        "weight_pct": 37.1
       },
       {
         "ticker": "XDG6.MI",
@@ -28714,7 +28715,7 @@
         "stop_loss": 35.172,
         "trailing_stop": 35.473,
         "current_gain_pct": -0.1,
-        "days_held": 4,
+        "days_held": 6,
         "pre_alert": false,
         "target_hit": false,
         "score": 25.6,
@@ -28765,7 +28766,7 @@
         "warning": null,
         "kama": 35.586,
         "k_pct": -0.37,
-        "weight_pct": 31.6
+        "weight_pct": 32.4
       }
     ],
     "history": [
@@ -33490,7 +33491,7 @@
         "stop_loss": 20.31,
         "trailing_stop": 20.31,
         "current_gain_pct": -0.6,
-        "days_held": 5,
+        "days_held": 7,
         "pre_alert": false,
         "target_hit": false,
         "score": 36.3,
@@ -33499,7 +33500,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-08 20:23 CET",
         "peak_score": 51.6,
-        "days_in_buy1": 2,
+        "days_in_buy1": 3,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -33544,7 +33545,7 @@
         "stop_loss": 24.808,
         "trailing_stop": 24.808,
         "current_gain_pct": -2.47,
-        "days_held": 1,
+        "days_held": 3,
         "pre_alert": false,
         "target_hit": false,
         "score": 43.6,
@@ -33553,7 +33554,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-09 23:11 CET",
         "peak_score": 46.1,
-        "days_in_buy1": 1,
+        "days_in_buy1": 2,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -37469,10 +37470,7 @@
         "exit_ts": "2026-12-09 23:11 CET"
       }
     ],
-    "cooldowns": {
-      "GLUX.MI": "2026-12-10",
-      "ESGO.MI": "2026-12-11"
-    }
+    "cooldowns": {}
   },
   "acqua": {
     "positions": [
@@ -37487,7 +37485,7 @@
         "stop_loss": 19.168,
         "trailing_stop": 19.315,
         "current_gain_pct": -1.23,
-        "days_held": 6,
+        "days_held": 8,
         "pre_alert": false,
         "target_hit": false,
         "score": 26.0,
@@ -37496,7 +37494,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-05 00:02 CET",
         "peak_score": 51.3,
-        "days_in_buy1": 4,
+        "days_in_buy1": 5,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -37538,7 +37536,7 @@
         "warning": null,
         "kama": 19.423,
         "k_pct": -0.75,
-        "weight_pct": 31.2
+        "weight_pct": 32.0
       },
       {
         "ticker": "AQWA.MI",
@@ -37549,28 +37547,29 @@
         "current_price": 29.545,
         "target_price": 31.544,
         "stop_loss": 29.108,
-        "trailing_stop": 29.189,
+        "trailing_stop": 29.215,
         "current_gain_pct": 0.22,
-        "days_held": 5,
+        "days_held": 7,
         "pre_alert": false,
         "target_hit": false,
-        "score": 33.0,
+        "score": 31.0,
         "er": 1.0,
         "current_level": "BUY1",
         "buy_level": "BUY1",
         "level_ts": "2026-12-07 21:37 CET",
         "peak_score": 50.5,
-        "days_in_buy1": 3,
+        "days_in_buy1": 4,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
-        "rvi_bullish": true,
-        "perf7": 1.27,
-        "perf30": 6.6,
+        "rvi_bullish": false,
+        "perf7": 1.11,
+        "perf30": 7.42,
         "stress_flags": [
-          "Score -18pt dal picco"
+          "AO calante",
+          "Score -20pt dal picco"
         ],
-        "stress_score": 1,
+        "stress_score": 2,
         "events": [
           {
             "ts": "2026-12-04 16:48 CET",
@@ -37590,9 +37589,9 @@
           }
         ],
         "warning": null,
-        "kama": 29.506,
-        "k_pct": 0.13,
-        "weight_pct": 39.6
+        "kama": 29.523,
+        "k_pct": 0.07,
+        "weight_pct": 38.1
       },
       {
         "ticker": "WATC.MI",
@@ -37605,7 +37604,7 @@
         "stop_loss": 7.602,
         "trailing_stop": 7.602,
         "current_gain_pct": -1.95,
-        "days_held": 5,
+        "days_held": 7,
         "pre_alert": false,
         "target_hit": false,
         "score": 24.3,
@@ -37657,7 +37656,7 @@
         "warning": null,
         "kama": 7.646,
         "k_pct": -0.8,
-        "weight_pct": 29.2
+        "weight_pct": 29.9
       }
     ],
     "history": [
@@ -43219,7 +43218,7 @@
         "perf7": 4.86,
         "perf30": 3.8,
         "warning": "Dati non disponibili",
-        "weight_pct": 35.9
+        "weight_pct": 42.2
       },
       {
         "ticker": "ROE.MI",
@@ -43232,26 +43231,27 @@
         "stop_loss": 10.646,
         "trailing_stop": 10.652,
         "current_gain_pct": -0.43,
-        "days_held": 5,
+        "days_held": 7,
         "pre_alert": false,
         "target_hit": false,
-        "score": 43.0,
+        "score": 31.4,
         "er": 0.7711,
         "current_level": "BUY1",
         "buy_level": "BUY1",
         "level_ts": "2026-12-04 07:57 CET",
         "peak_score": 45.9,
-        "days_in_buy1": 6,
+        "days_in_buy1": 7,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
         "rvi_bullish": true,
-        "perf7": 1.58,
+        "perf7": 0.77,
         "perf30": 1.71,
         "stress_flags": [
-          "KAMA rotta"
+          "KAMA rotta",
+          "Score -14pt dal picco"
         ],
-        "stress_score": 1,
+        "stress_score": 2,
         "events": [
           {
             "ts": "2026-12-04 07:57 CET",
@@ -43263,9 +43263,9 @@
           }
         ],
         "warning": null,
-        "kama": 10.701,
-        "k_pct": -0.14,
-        "weight_pct": 31.5
+        "kama": 10.694,
+        "k_pct": -0.08,
+        "weight_pct": 27.1
       },
       {
         "ticker": "QUAD.MI",
@@ -43278,10 +43278,10 @@
         "stop_loss": 6.384,
         "trailing_stop": 6.384,
         "current_gain_pct": -1.46,
-        "days_held": 5,
+        "days_held": 7,
         "pre_alert": false,
         "target_hit": false,
-        "score": 44.6,
+        "score": 35.6,
         "er": 0.7174,
         "current_level": "EXIT2",
         "buy_level": "EXIT2",
@@ -43292,10 +43292,12 @@
         "sar_bullish": true,
         "vortex_bullish": false,
         "rvi_bullish": true,
-        "perf7": 9.98,
-        "perf30": 3.05,
-        "stress_flags": [],
-        "stress_score": 0,
+        "perf7": 1.18,
+        "perf30": 0.31,
+        "stress_flags": [
+          "Score -13pt dal picco"
+        ],
+        "stress_score": 1,
         "events": [
           {
             "ts": "2026-12-04 16:48 CET",
@@ -43316,8 +43318,8 @@
         ],
         "warning": null,
         "kama": 6.414,
-        "k_pct": 0.17,
-        "weight_pct": 32.7
+        "k_pct": 0.16,
+        "weight_pct": 30.7
       }
     ],
     "history": [
