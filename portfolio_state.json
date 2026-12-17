@@ -71,7 +71,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-16 18:50 CET",
         "peak_score": 45.4,
-        "days_in_buy1": 2,
+        "days_in_buy1": 3,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -2066,16 +2066,16 @@
         "entry_date": "2026-12-03",
         "entry_ts": "2026-12-03 09:47 CET",
         "entry_price": 53.24,
-        "current_price": 53.93,
+        "current_price": 54.33,
         "target_price": 56.967,
         "stop_loss": 51.448,
         "trailing_stop": 53.574,
-        "current_gain_pct": 1.3,
+        "current_gain_pct": 2.05,
         "days_held": 14,
         "pre_alert": false,
         "target_hit": false,
-        "score": 21.1,
-        "er": 0.0815,
+        "score": 22.1,
+        "er": 0.014,
         "current_level": "EXIT2",
         "buy_level": "EXIT2",
         "level_ts": "2026-12-16 18:50 CET",
@@ -2085,12 +2085,12 @@
         "sar_bullish": true,
         "vortex_bullish": true,
         "rvi_bullish": false,
-        "perf7": 0.78,
-        "perf30": 11.31,
+        "perf7": 1.53,
+        "perf30": 12.14,
         "stress_flags": [
           "AO calante",
           "ER<0.4",
-          "Score -30pt dal picco"
+          "Score -29pt dal picco"
         ],
         "stress_score": 3,
         "events": [
@@ -2152,9 +2152,9 @@
           }
         ],
         "warning": null,
-        "kama": 53.881,
-        "k_pct": 0.09,
-        "weight_pct": 54.0
+        "kama": 53.906,
+        "k_pct": 0.79,
+        "weight_pct": 52.2
       },
       {
         "ticker": "WDEF.MI",
@@ -2162,34 +2162,35 @@
         "entry_date": "2026-12-03",
         "entry_ts": "2026-12-03 09:47 CET",
         "entry_price": 31.8,
-        "current_price": 32.305,
+        "current_price": 32.51,
         "target_price": 34.026,
         "stop_loss": 30.685,
         "trailing_stop": 32.454,
-        "current_gain_pct": 1.59,
+        "current_gain_pct": 2.23,
         "days_held": 14,
         "pre_alert": false,
         "target_hit": false,
-        "score": 18.0,
-        "er": 0.0013,
+        "score": 20.2,
+        "er": 0.0592,
         "current_level": "EXIT2",
         "buy_level": "EXIT2",
         "level_ts": "2026-12-16 18:50 CET",
         "peak_score": 53.2,
         "days_in_buy1": 2,
         "trend": "VERDE",
-        "sar_bullish": true,
+        "sar_bullish": false,
         "vortex_bullish": true,
         "rvi_bullish": false,
-        "perf7": -0.17,
-        "perf30": 7.65,
+        "perf7": 0.46,
+        "perf30": 8.33,
         "stress_flags": [
           "KAMA rotta",
+          "SAR bear",
           "AO calante",
           "ER<0.4",
-          "Score -35pt dal picco"
+          "Score -33pt dal picco"
         ],
-        "stress_score": 4,
+        "stress_score": 5,
         "events": [
           {
             "ts": "2026-12-03 09:47 CET",
@@ -2233,9 +2234,9 @@
           }
         ],
         "warning": null,
-        "kama": 32.806,
-        "k_pct": -1.53,
-        "weight_pct": 46.0
+        "kama": 32.858,
+        "k_pct": -1.06,
+        "weight_pct": 47.8
       }
     ],
     "history": [
@@ -5585,112 +5586,37 @@
   "energia": {
     "positions": [
       {
-        "ticker": "EEA.MI",
-        "name": "iShares MSCI Europe ESG ETF",
-        "entry_date": "2026-12-04",
-        "entry_ts": "2026-12-04 16:48 CET",
-        "entry_price": 8.533,
-        "current_price": 8.574,
-        "target_price": 9.13,
-        "stop_loss": 8.452,
-        "trailing_stop": 8.508,
-        "current_gain_pct": 0.48,
-        "days_held": 13,
-        "pre_alert": false,
-        "target_hit": false,
-        "score": 22.2,
-        "er": 0.4487,
-        "current_level": "BUY1",
-        "buy_level": "BUY1",
-        "level_ts": "2026-12-17 15:02 CET",
-        "peak_score": 50.1,
-        "days_in_buy1": 4,
-        "trend": "VERDE",
-        "sar_bullish": true,
-        "vortex_bullish": false,
-        "rvi_bullish": false,
-        "perf7": 0.45,
-        "perf30": 6.73,
-        "stress_flags": [
-          "Score -28pt dal picco"
-        ],
-        "stress_score": 1,
-        "events": [
-          {
-            "ts": "2026-12-04 16:48 CET",
-            "level": "BUY2",
-            "reason": "Score 50.0\u226545 \u00b7 AO>0 \u00b7 ER 1.00\u22650.5 \u00b7 SAR bull",
-            "size_pct": 70,
-            "score": 50.0,
-            "er": 1.0
-          },
-          {
-            "ts": "2026-12-08 20:23 CET",
-            "level": "DOWNGRADE_BUY1",
-            "reason": "BUY2\u2192BUY1: Score 41.5<45",
-            "size_pct": 75,
-            "score": 41.5,
-            "er": 0.72
-          },
-          {
-            "ts": "2026-12-12 01:16 CET",
-            "level": "EXIT2",
-            "reason": "Score -28pt (50\u219222) \u00b7 ER 0.21<0.4",
-            "size_pct": 75,
-            "score": 22.1,
-            "er": 0.21
-          },
-          {
-            "ts": "2026-12-16 03:51 CET",
-            "level": "EXIT1",
-            "reason": "AO in calo 3+ sessioni",
-            "size_pct": 40,
-            "score": 27.9,
-            "er": 0.45
-          },
-          {
-            "ts": "2026-12-17 15:02 CET",
-            "level": "BUY1",
-            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.45>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
-            "size_pct": 35,
-            "score": 22.2,
-            "er": 0.45
-          }
-        ],
-        "warning": null,
-        "kama": 8.502,
-        "k_pct": 0.84,
-        "weight_pct": 57.5
-      },
-      {
         "ticker": "VOLT.MI",
         "name": "Amundi MSCI New Energy Transition",
         "entry_date": "2026-12-17",
         "entry_ts": "2026-12-17 15:02 CET",
         "entry_price": 34.76,
-        "current_price": 34.76,
+        "current_price": 35.375,
         "target_price": 37.193,
         "stop_loss": 33.569,
-        "trailing_stop": 33.569,
-        "current_gain_pct": 0.0,
+        "trailing_stop": 34.118,
+        "current_gain_pct": 1.77,
         "days_held": 0,
         "pre_alert": false,
         "target_hit": false,
-        "score": 16.4,
-        "er": 0.4528,
-        "current_level": "BUY1",
-        "buy_level": "BUY1",
-        "level_ts": "2026-12-17 15:02 CET",
-        "peak_score": 16.4,
-        "days_in_buy1": 1,
-        "trend": "ROSSO",
+        "score": 29.9,
+        "er": 0.2667,
+        "current_level": "EXIT2",
+        "buy_level": "EXIT2",
+        "level_ts": "2026-12-17 20:36 CET",
+        "peak_score": 29.9,
+        "days_in_buy1": 2,
+        "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
         "rvi_bullish": false,
-        "perf7": 1.88,
-        "perf30": -5.54,
-        "stress_flags": [],
-        "stress_score": 0,
+        "perf7": 3.68,
+        "perf30": -3.87,
+        "stress_flags": [
+          "AO negativo",
+          "ER<0.4"
+        ],
+        "stress_score": 2,
         "events": [
           {
             "ts": "2026-12-17 15:02 CET",
@@ -5699,12 +5625,20 @@
             "size_pct": 35,
             "score": 16.4,
             "er": 0.45
+          },
+          {
+            "ts": "2026-12-17 20:36 CET",
+            "level": "EXIT2",
+            "reason": "Score -8pt (38\u219230) \u00b7 ER 0.27<0.4",
+            "size_pct": 75,
+            "score": 29.9,
+            "er": 0.27
           }
         ],
         "warning": null,
-        "kama": 34.704,
-        "k_pct": 0.16,
-        "weight_pct": 42.5
+        "kama": 34.804,
+        "k_pct": 1.64,
+        "weight_pct": 100.0
       }
     ],
     "history": [
@@ -10861,9 +10795,103 @@
         "final_gain_pct": -1.39,
         "exit_date": "2026-12-15",
         "exit_ts": "2026-12-15 04:19 CET"
+      },
+      {
+        "ticker": "EEA.MI",
+        "name": "iShares MSCI Europe ESG ETF",
+        "entry_date": "2026-12-04",
+        "entry_ts": "2026-12-04 16:48 CET",
+        "entry_price": 8.533,
+        "current_price": 8.574,
+        "target_price": 9.13,
+        "stop_loss": 8.452,
+        "trailing_stop": 8.508,
+        "current_gain_pct": 0.48,
+        "days_held": 13,
+        "pre_alert": false,
+        "target_hit": false,
+        "score": 22.2,
+        "er": 0.4487,
+        "current_level": "BUY1",
+        "buy_level": "BUY1",
+        "level_ts": "2026-12-17 15:02 CET",
+        "peak_score": 50.1,
+        "days_in_buy1": 4,
+        "trend": "VERDE",
+        "sar_bullish": true,
+        "vortex_bullish": false,
+        "rvi_bullish": false,
+        "perf7": 0.45,
+        "perf30": 6.73,
+        "stress_flags": [
+          "Score -28pt dal picco"
+        ],
+        "stress_score": 1,
+        "events": [
+          {
+            "ts": "2026-12-04 16:48 CET",
+            "level": "BUY2",
+            "reason": "Score 50.0\u226545 \u00b7 AO>0 \u00b7 ER 1.00\u22650.5 \u00b7 SAR bull",
+            "size_pct": 70,
+            "score": 50.0,
+            "er": 1.0
+          },
+          {
+            "ts": "2026-12-08 20:23 CET",
+            "level": "DOWNGRADE_BUY1",
+            "reason": "BUY2\u2192BUY1: Score 41.5<45",
+            "size_pct": 75,
+            "score": 41.5,
+            "er": 0.72
+          },
+          {
+            "ts": "2026-12-12 01:16 CET",
+            "level": "EXIT2",
+            "reason": "Score -28pt (50\u219222) \u00b7 ER 0.21<0.4",
+            "size_pct": 75,
+            "score": 22.1,
+            "er": 0.21
+          },
+          {
+            "ts": "2026-12-16 03:51 CET",
+            "level": "EXIT1",
+            "reason": "AO in calo 3+ sessioni",
+            "size_pct": 40,
+            "score": 27.9,
+            "er": 0.45
+          },
+          {
+            "ts": "2026-12-17 15:02 CET",
+            "level": "BUY1",
+            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.45>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
+            "size_pct": 35,
+            "score": 22.2,
+            "er": 0.45
+          },
+          {
+            "ts": "2026-12-17 20:36 CET",
+            "level": "EXIT3",
+            "reason": "Score 16.8<18 soglia BUY1",
+            "size_pct": 100,
+            "score": 16.8,
+            "er": 0.15
+          }
+        ],
+        "warning": null,
+        "kama": 8.502,
+        "k_pct": 0.84,
+        "weight_pct": 57.5,
+        "exit_level": "EXIT3",
+        "exit_reason": "Score 16.8<18 soglia BUY1",
+        "exit_price": 8.419,
+        "final_gain_pct": -1.34,
+        "exit_date": "2026-12-17",
+        "exit_ts": "2026-12-17 20:36 CET"
       }
     ],
-    "cooldowns": {}
+    "cooldowns": {
+      "EEA.MI": "2026-12-19"
+    }
   },
   "salute": {
     "positions": [
@@ -10873,29 +10901,31 @@
         "entry_date": "2026-12-17",
         "entry_ts": "2026-12-17 15:02 CET",
         "entry_price": 8.966,
-        "current_price": 8.966,
+        "current_price": 9.06,
         "target_price": 9.594,
         "stop_loss": 8.87,
-        "trailing_stop": 8.87,
-        "current_gain_pct": 0.0,
+        "trailing_stop": 8.964,
+        "current_gain_pct": 1.05,
         "days_held": 0,
         "pre_alert": false,
         "target_hit": false,
-        "score": 28.2,
-        "er": 0.5969,
+        "score": 33.0,
+        "er": 0.6749,
         "current_level": "BUY1",
         "buy_level": "BUY1",
         "level_ts": "2026-12-17 15:02 CET",
-        "peak_score": 28.2,
-        "days_in_buy1": 1,
+        "peak_score": 33.0,
+        "days_in_buy1": 2,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
         "rvi_bullish": true,
-        "perf7": 1.15,
-        "perf30": -4.64,
-        "stress_flags": [],
-        "stress_score": 0,
+        "perf7": 2.21,
+        "perf30": -3.64,
+        "stress_flags": [
+          "AO negativo"
+        ],
+        "stress_score": 1,
         "events": [
           {
             "ts": "2026-12-17 15:02 CET",
@@ -10907,8 +10937,8 @@
           }
         ],
         "warning": null,
-        "kama": 8.836,
-        "k_pct": 1.47,
+        "kama": 8.863,
+        "k_pct": 2.23,
         "weight_pct": 100.0
       }
     ],
@@ -29024,16 +29054,16 @@
         "entry_date": "2026-11-06",
         "entry_ts": "2026-11-06 15:51 CET",
         "entry_price": 7.95,
-        "current_price": 9.382,
+        "current_price": 9.326,
         "target_price": 8.507,
         "stop_loss": 7.864,
         "trailing_stop": 9.234,
-        "current_gain_pct": 18.01,
+        "current_gain_pct": 17.31,
         "days_held": 41,
         "pre_alert": false,
         "target_hit": true,
-        "score": 30.9,
-        "er": 0.4565,
+        "score": 24.4,
+        "er": 0.2,
         "current_level": "EXIT2",
         "buy_level": "EXIT2",
         "level_ts": "2026-12-12 01:17 CET",
@@ -29043,13 +29073,14 @@
         "sar_bullish": true,
         "vortex_bullish": true,
         "rvi_bullish": true,
-        "perf7": 3.62,
-        "perf30": 23.43,
+        "perf7": 3.06,
+        "perf30": 22.69,
         "stress_flags": [
           "AO calante",
-          "Score -23pt dal picco"
+          "ER<0.4",
+          "Score -30pt dal picco"
         ],
-        "stress_score": 2,
+        "stress_score": 3,
         "events": [
           {
             "ts": "2026-11-06 15:51 CET",
@@ -29133,9 +29164,9 @@
           }
         ],
         "warning": null,
-        "kama": 9.246,
-        "k_pct": 1.47,
-        "weight_pct": 40.6
+        "kama": 9.26,
+        "k_pct": 0.71,
+        "weight_pct": 34.3
       },
       {
         "ticker": "SNSR.MI",
@@ -29143,16 +29174,16 @@
         "entry_date": "2026-12-16",
         "entry_ts": "2026-12-16 03:51 CET",
         "entry_price": 17.238,
-        "current_price": 17.846,
+        "current_price": 18.168,
         "target_price": 18.445,
         "stop_loss": 17.034,
-        "trailing_stop": 17.618,
-        "current_gain_pct": 3.53,
+        "trailing_stop": 17.93,
+        "current_gain_pct": 5.4,
         "days_held": 1,
         "pre_alert": false,
         "target_hit": false,
-        "score": 45.2,
-        "er": 0.7653,
+        "score": 46.8,
+        "er": 0.7995,
         "current_level": "BUY2",
         "buy_level": "BUY2",
         "level_ts": "2026-12-17 15:02 CET",
@@ -29162,12 +29193,10 @@
         "sar_bullish": true,
         "vortex_bullish": false,
         "rvi_bullish": false,
-        "perf7": 7.2,
-        "perf30": 16.5,
-        "stress_flags": [
-          "Score -7pt dal picco"
-        ],
-        "stress_score": 1,
+        "perf7": 9.13,
+        "perf30": 18.61,
+        "stress_flags": [],
+        "stress_score": 0,
         "events": [
           {
             "ts": "2026-12-16 03:51 CET",
@@ -29195,9 +29224,9 @@
           }
         ],
         "warning": null,
-        "kama": 17.422,
-        "k_pct": 2.43,
-        "weight_pct": 59.4
+        "kama": 17.565,
+        "k_pct": 3.43,
+        "weight_pct": 65.7
       }
     ],
     "history": [
@@ -34115,33 +34144,34 @@
         "entry_date": "2026-12-04",
         "entry_ts": "2026-12-04 16:48 CET",
         "entry_price": 20.68,
-        "current_price": 20.28,
+        "current_price": 20.27,
         "target_price": 22.128,
         "stop_loss": 20.31,
         "trailing_stop": 20.31,
-        "current_gain_pct": -1.93,
+        "current_gain_pct": -1.98,
         "days_held": 13,
         "pre_alert": false,
         "target_hit": false,
-        "score": 23.9,
-        "er": 0.6271,
+        "score": 24.1,
+        "er": 0.6441,
         "current_level": "EXIT1",
         "buy_level": "EXIT1",
         "level_ts": "2026-12-17 15:02 CET",
         "peak_score": 51.6,
         "days_in_buy1": 5,
         "trend": "VERDE",
-        "sar_bullish": true,
+        "sar_bullish": false,
         "vortex_bullish": true,
         "rvi_bullish": false,
-        "perf7": -1.15,
-        "perf30": 2.6,
+        "perf7": -1.19,
+        "perf30": 2.55,
         "stress_flags": [
           "KAMA rotta",
+          "SAR bear",
           "AO calante",
           "Score -28pt dal picco"
         ],
-        "stress_score": 3,
+        "stress_score": 4,
         "events": [
           {
             "ts": "2026-12-04 16:48 CET",
@@ -34185,8 +34215,8 @@
           }
         ],
         "warning": null,
-        "kama": 20.403,
-        "k_pct": -0.6,
+        "kama": 20.397,
+        "k_pct": -0.62,
         "weight_pct": 100.0
       }
     ],
