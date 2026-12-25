@@ -71,7 +71,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-23 15:42 CET",
         "peak_score": 42.0,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -2340,7 +2340,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-22 21:43 CET",
         "peak_score": 43.1,
-        "days_in_buy1": 6,
+        "days_in_buy1": 7,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -5913,7 +5913,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-23 15:42 CET",
         "peak_score": 37.2,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -11279,7 +11279,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-23 21:29 CET",
         "peak_score": 51.1,
-        "days_in_buy1": 4,
+        "days_in_buy1": 5,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": false,
@@ -11357,7 +11357,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-23 15:42 CET",
         "peak_score": 36.9,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": false,
@@ -11401,7 +11401,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-23 15:42 CET",
         "peak_score": 40.4,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -18216,7 +18216,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-23 15:42 CET",
         "peak_score": 31.2,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -18262,7 +18262,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-23 15:42 CET",
         "peak_score": 38.3,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": false,
@@ -20210,69 +20210,6 @@
   "infrastrutture": {
     "positions": [
       {
-        "ticker": "CIT.MI",
-        "name": "Global X Smart City ETF",
-        "entry_date": "2026-12-21",
-        "entry_ts": "2026-12-21 17:43 CET",
-        "entry_price": 5.325,
-        "current_price": 5.262,
-        "target_price": 5.698,
-        "stop_loss": 5.185,
-        "trailing_stop": 5.185,
-        "current_gain_pct": -1.18,
-        "days_held": 4,
-        "pre_alert": false,
-        "target_hit": false,
-        "score": 20.6,
-        "er": 0.4143,
-        "current_level": "BUY1",
-        "buy_level": "BUY1",
-        "level_ts": "2026-12-22 21:43 CET",
-        "peak_score": 34.3,
-        "days_in_buy1": 7,
-        "trend": "GRIGIO",
-        "sar_bullish": true,
-        "vortex_bullish": true,
-        "rvi_bullish": true,
-        "perf7": 2.08,
-        "perf30": -7.67,
-        "stress_flags": [
-          "AO negativo",
-          "Score -14pt dal picco"
-        ],
-        "stress_score": 2,
-        "events": [
-          {
-            "ts": "2026-12-21 17:43 CET",
-            "level": "BUY1",
-            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.45>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
-            "size_pct": 35,
-            "score": 32.7,
-            "er": 0.45
-          },
-          {
-            "ts": "2026-12-22 00:29 CET",
-            "level": "EXIT2",
-            "reason": "Score -9pt (33\u219224) \u00b7 ER 0.15<0.4",
-            "size_pct": 75,
-            "score": 23.7,
-            "er": 0.15
-          },
-          {
-            "ts": "2026-12-22 21:43 CET",
-            "level": "BUY1",
-            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.37>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
-            "size_pct": 35,
-            "score": 26.7,
-            "er": 0.37
-          }
-        ],
-        "warning": null,
-        "kama": 5.219,
-        "k_pct": 0.82,
-        "weight_pct": 39.3
-      },
-      {
         "ticker": "SCITY.MI",
         "name": "iShares Smart City Infrastructure",
         "entry_date": "2026-12-23",
@@ -20292,7 +20229,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-23 21:29 CET",
         "peak_score": 31.8,
-        "days_in_buy1": 4,
+        "days_in_buy1": 5,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": false,
@@ -20314,7 +20251,7 @@
         "warning": null,
         "kama": 80.815,
         "k_pct": 3.0,
-        "weight_pct": 60.7
+        "weight_pct": 100.0
       }
     ],
     "history": [
@@ -24650,9 +24587,88 @@
         "final_gain_pct": -2.23,
         "exit_date": "2026-12-22",
         "exit_ts": "2026-12-22 00:29 CET"
+      },
+      {
+        "ticker": "CIT.MI",
+        "name": "Global X Smart City ETF",
+        "entry_date": "2026-12-21",
+        "entry_ts": "2026-12-21 17:43 CET",
+        "entry_price": 5.325,
+        "current_price": 5.262,
+        "target_price": 5.698,
+        "stop_loss": 5.185,
+        "trailing_stop": 5.185,
+        "current_gain_pct": -1.18,
+        "days_held": 4,
+        "pre_alert": false,
+        "target_hit": false,
+        "score": 20.6,
+        "er": 0.4143,
+        "current_level": "BUY1",
+        "buy_level": "BUY1",
+        "level_ts": "2026-12-22 21:43 CET",
+        "peak_score": 34.3,
+        "days_in_buy1": 7,
+        "trend": "GRIGIO",
+        "sar_bullish": true,
+        "vortex_bullish": true,
+        "rvi_bullish": true,
+        "perf7": 2.08,
+        "perf30": -7.67,
+        "stress_flags": [
+          "AO negativo",
+          "Score -14pt dal picco"
+        ],
+        "stress_score": 2,
+        "events": [
+          {
+            "ts": "2026-12-21 17:43 CET",
+            "level": "BUY1",
+            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.45>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
+            "size_pct": 35,
+            "score": 32.7,
+            "er": 0.45
+          },
+          {
+            "ts": "2026-12-22 00:29 CET",
+            "level": "EXIT2",
+            "reason": "Score -9pt (33\u219224) \u00b7 ER 0.15<0.4",
+            "size_pct": 75,
+            "score": 23.7,
+            "er": 0.15
+          },
+          {
+            "ts": "2026-12-22 21:43 CET",
+            "level": "BUY1",
+            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.37>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
+            "size_pct": 35,
+            "score": 26.7,
+            "er": 0.37
+          },
+          {
+            "ts": "2026-12-25 21:27 CET",
+            "level": "EXIT1b",
+            "reason": "Time stop: 8gg in BUY1",
+            "size_pct": 100,
+            "score": 20.6,
+            "er": 0.41
+          }
+        ],
+        "warning": null,
+        "kama": 5.219,
+        "k_pct": 0.82,
+        "weight_pct": 39.3,
+        "exit_level": "EXIT1b",
+        "exit_reason": "Time stop: 8gg in BUY1",
+        "exit_price": 5.262,
+        "final_gain_pct": -1.18,
+        "exit_date": "2026-12-25",
+        "exit_ts": "2026-12-25 21:27 CET"
       }
     ],
-    "cooldowns": {}
+    "cooldowns": {
+      "CIT.MI": "2026-12-27"
+    }
   },
   "risorse": {
     "positions": [
@@ -24676,7 +24692,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-23 15:42 CET",
         "peak_score": 46.5,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -24722,7 +24738,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-24 15:42 CET",
         "peak_score": 35.9,
-        "days_in_buy1": 3,
+        "days_in_buy1": 4,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": false,
@@ -30265,7 +30281,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-22 21:43 CET",
         "peak_score": 53.5,
-        "days_in_buy1": 6,
+        "days_in_buy1": 7,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": false,
@@ -39556,7 +39572,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-23 15:42 CET",
         "peak_score": 48.1,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -39600,7 +39616,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-24 15:43 CET",
         "peak_score": 33.8,
-        "days_in_buy1": 3,
+        "days_in_buy1": 4,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": false,
@@ -43095,7 +43111,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-23 21:29 CET",
         "peak_score": 50.3,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -45615,69 +45631,7 @@
         "perf7": 4.86,
         "perf30": 3.8,
         "warning": "Dati non disponibili",
-        "weight_pct": 38.8
-      },
-      {
-        "ticker": "KWBE.MI",
-        "name": "L&G ROBO Global Robotics ETF",
-        "entry_date": "2026-12-21",
-        "entry_ts": "2026-12-21 17:43 CET",
-        "entry_price": 11.04,
-        "current_price": 11.058,
-        "target_price": 11.813,
-        "stop_loss": 10.691,
-        "trailing_stop": 10.76,
-        "current_gain_pct": 0.16,
-        "days_held": 4,
-        "pre_alert": false,
-        "target_hit": false,
-        "score": 31.6,
-        "er": 0.3944,
-        "current_level": "BUY1",
-        "buy_level": "BUY1",
-        "level_ts": "2026-12-23 15:42 CET",
-        "peak_score": 37.2,
-        "days_in_buy1": 7,
-        "trend": "GRIGIO",
-        "sar_bullish": true,
-        "vortex_bullish": true,
-        "rvi_bullish": true,
-        "perf7": 3.54,
-        "perf30": -3.59,
-        "stress_flags": [
-          "ER<0.4"
-        ],
-        "stress_score": 1,
-        "events": [
-          {
-            "ts": "2026-12-21 17:43 CET",
-            "level": "BUY1",
-            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.45>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
-            "size_pct": 35,
-            "score": 37.2,
-            "er": 0.45
-          },
-          {
-            "ts": "2026-12-22 15:51 CET",
-            "level": "EXIT2",
-            "reason": "Score -18pt (37\u219220) \u00b7 ER 0.36<0.4",
-            "size_pct": 75,
-            "score": 19.6,
-            "er": 0.36
-          },
-          {
-            "ts": "2026-12-23 15:42 CET",
-            "level": "BUY1",
-            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.41>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
-            "size_pct": 35,
-            "score": 32.9,
-            "er": 0.41
-          }
-        ],
-        "warning": null,
-        "kama": 10.814,
-        "k_pct": 2.26,
-        "weight_pct": 25.0
+        "weight_pct": 38.0
       },
       {
         "ticker": "IVAI.MI",
@@ -45729,7 +45683,51 @@
         "warning": null,
         "kama": 8.411,
         "k_pct": 2.57,
-        "weight_pct": 36.2
+        "weight_pct": 35.4
+      },
+      {
+        "ticker": "WMGT.MI",
+        "name": "WisdomTree Quality Dividend ETF",
+        "entry_date": "2026-12-25",
+        "entry_ts": "2026-12-25 21:27 CET",
+        "entry_price": 33.345,
+        "current_price": 33.345,
+        "target_price": 35.679,
+        "stop_loss": 32.286,
+        "trailing_stop": 32.286,
+        "current_gain_pct": 0.0,
+        "days_held": 0,
+        "pre_alert": false,
+        "target_hit": false,
+        "score": 34.3,
+        "er": 0.4773,
+        "current_level": "BUY1",
+        "buy_level": "BUY1",
+        "level_ts": "2026-12-25 21:27 CET",
+        "peak_score": 34.3,
+        "days_in_buy1": 1,
+        "trend": "GRIGIO",
+        "sar_bullish": true,
+        "vortex_bullish": false,
+        "rvi_bullish": false,
+        "perf7": 4.37,
+        "perf30": 3.7,
+        "stress_flags": [],
+        "stress_score": 0,
+        "events": [
+          {
+            "ts": "2026-12-25 21:27 CET",
+            "level": "BUY1",
+            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.48>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
+            "size_pct": 35,
+            "score": 34.3,
+            "er": 0.48
+          }
+        ],
+        "warning": null,
+        "kama": 32.655,
+        "k_pct": 2.11,
+        "weight_pct": 26.6
       }
     ],
     "history": [
@@ -49939,8 +49937,86 @@
         "final_gain_pct": -1.47,
         "exit_date": "2026-12-17",
         "exit_ts": "2026-12-17 15:02 CET"
+      },
+      {
+        "ticker": "KWBE.MI",
+        "name": "L&G ROBO Global Robotics ETF",
+        "entry_date": "2026-12-21",
+        "entry_ts": "2026-12-21 17:43 CET",
+        "entry_price": 11.04,
+        "current_price": 11.058,
+        "target_price": 11.813,
+        "stop_loss": 10.691,
+        "trailing_stop": 10.76,
+        "current_gain_pct": 0.16,
+        "days_held": 4,
+        "pre_alert": false,
+        "target_hit": false,
+        "score": 31.6,
+        "er": 0.3944,
+        "current_level": "BUY1",
+        "buy_level": "BUY1",
+        "level_ts": "2026-12-23 15:42 CET",
+        "peak_score": 37.2,
+        "days_in_buy1": 7,
+        "trend": "GRIGIO",
+        "sar_bullish": true,
+        "vortex_bullish": true,
+        "rvi_bullish": true,
+        "perf7": 3.54,
+        "perf30": -3.59,
+        "stress_flags": [
+          "ER<0.4"
+        ],
+        "stress_score": 1,
+        "events": [
+          {
+            "ts": "2026-12-21 17:43 CET",
+            "level": "BUY1",
+            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.45>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
+            "size_pct": 35,
+            "score": 37.2,
+            "er": 0.45
+          },
+          {
+            "ts": "2026-12-22 15:51 CET",
+            "level": "EXIT2",
+            "reason": "Score -18pt (37\u219220) \u00b7 ER 0.36<0.4",
+            "size_pct": 75,
+            "score": 19.6,
+            "er": 0.36
+          },
+          {
+            "ts": "2026-12-23 15:42 CET",
+            "level": "BUY1",
+            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.41>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
+            "size_pct": 35,
+            "score": 32.9,
+            "er": 0.41
+          },
+          {
+            "ts": "2026-12-25 21:27 CET",
+            "level": "EXIT1b",
+            "reason": "Time stop: 8gg in BUY1",
+            "size_pct": 100,
+            "score": 31.6,
+            "er": 0.39
+          }
+        ],
+        "warning": null,
+        "kama": 10.814,
+        "k_pct": 2.26,
+        "weight_pct": 25.0,
+        "exit_level": "EXIT1b",
+        "exit_reason": "Time stop: 8gg in BUY1",
+        "exit_price": 11.058,
+        "final_gain_pct": 0.16,
+        "exit_date": "2026-12-25",
+        "exit_ts": "2026-12-25 21:27 CET"
       }
     ],
-    "cooldowns": {}
+    "cooldowns": {
+      "KWBE.MI": "2026-12-27"
+    }
   }
 }
