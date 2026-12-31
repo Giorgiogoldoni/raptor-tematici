@@ -62,7 +62,7 @@
         "stop_loss": 11.432,
         "trailing_stop": 11.588,
         "current_gain_pct": 1.35,
-        "days_held": 1,
+        "days_held": 2,
         "pre_alert": false,
         "target_hit": false,
         "score": 52.5,
@@ -2172,9 +2172,7 @@
         "exit_ts": "2026-12-29 16:40 CET"
       }
     ],
-    "cooldowns": {
-      "CTEK.MI": "2026-12-31"
-    }
+    "cooldowns": {}
   },
   "difesa": {
     "positions": [
@@ -2189,7 +2187,7 @@
         "stop_loss": 51.448,
         "trailing_stop": 56.953,
         "current_gain_pct": 9.86,
-        "days_held": 27,
+        "days_held": 28,
         "pre_alert": false,
         "target_hit": true,
         "score": 45.2,
@@ -2198,7 +2196,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-28 18:34 CET",
         "peak_score": 50.8,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -2313,7 +2311,7 @@
         "stop_loss": 20.234,
         "trailing_stop": 20.906,
         "current_gain_pct": 0.96,
-        "days_held": 12,
+        "days_held": 13,
         "pre_alert": false,
         "target_hit": false,
         "score": 31.4,
@@ -2322,7 +2320,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 15:55 CET",
         "peak_score": 47.6,
-        "days_in_buy1": 2,
+        "days_in_buy1": 3,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -2407,7 +2405,7 @@
         "stop_loss": 8.932,
         "trailing_stop": 9.703,
         "current_gain_pct": 8.4,
-        "days_held": 2,
+        "days_held": 3,
         "pre_alert": false,
         "target_hit": true,
         "score": 53.8,
@@ -5950,7 +5948,7 @@
         "stop_loss": 65.433,
         "trailing_stop": 66.392,
         "current_gain_pct": 0.64,
-        "days_held": 7,
+        "days_held": 8,
         "pre_alert": false,
         "target_hit": false,
         "score": 33.6,
@@ -5959,7 +5957,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-29 23:03 CET",
         "peak_score": 49.7,
-        "days_in_buy1": 3,
+        "days_in_buy1": 4,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -6007,7 +6005,7 @@
         "warning": null,
         "kama": 66.562,
         "k_pct": 1.94,
-        "weight_pct": 28.9
+        "weight_pct": 29.1
       },
       {
         "ticker": "NUCL.MI",
@@ -6020,7 +6018,7 @@
         "stop_loss": 35.533,
         "trailing_stop": 36.012,
         "current_gain_pct": -0.43,
-        "days_held": 7,
+        "days_held": 8,
         "pre_alert": false,
         "target_hit": false,
         "score": 31.4,
@@ -6062,7 +6060,7 @@
         "warning": null,
         "kama": 36.787,
         "k_pct": 0.99,
-        "weight_pct": 27.0
+        "weight_pct": 27.2
       },
       {
         "ticker": "RNRG.MI",
@@ -6075,10 +6073,10 @@
         "stop_loss": 10.474,
         "trailing_stop": 10.474,
         "current_gain_pct": -0.42,
-        "days_held": 1,
+        "days_held": 2,
         "pre_alert": false,
         "target_hit": false,
-        "score": 51.3,
+        "score": 50.6,
         "er": 1.0,
         "current_level": "BUY2",
         "buy_level": "BUY2",
@@ -6087,10 +6085,10 @@
         "days_in_buy1": 0,
         "trend": "VERDE",
         "sar_bullish": true,
-        "vortex_bullish": false,
+        "vortex_bullish": true,
         "rvi_bullish": true,
         "perf7": 5.08,
-        "perf30": 5.19,
+        "perf30": 6.49,
         "stress_flags": [],
         "stress_score": 0,
         "events": [
@@ -6104,9 +6102,9 @@
           }
         ],
         "warning": null,
-        "kama": 10.469,
-        "k_pct": 0.72,
-        "weight_pct": 44.1
+        "kama": 10.502,
+        "k_pct": 0.4,
+        "weight_pct": 43.8
       }
     ],
     "history": [
@@ -11484,9 +11482,7 @@
         "exit_ts": "2026-12-29 16:40 CET"
       }
     ],
-    "cooldowns": {
-      "WNDE.MI": "2026-12-31"
-    }
+    "cooldowns": {}
   },
   "salute": {
     "positions": [
@@ -11501,7 +11497,7 @@
         "stop_loss": 17.182,
         "trailing_stop": 17.34,
         "current_gain_pct": 0.82,
-        "days_held": 1,
+        "days_held": 2,
         "pre_alert": false,
         "target_hit": false,
         "score": 37.7,
@@ -11510,7 +11506,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 15:56 CET",
         "peak_score": 47.4,
-        "days_in_buy1": 2,
+        "days_in_buy1": 3,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -11555,7 +11551,7 @@
         "stop_loss": 10.646,
         "trailing_stop": 10.646,
         "current_gain_pct": -0.68,
-        "days_held": 0,
+        "days_held": 1,
         "pre_alert": false,
         "target_hit": false,
         "score": 45.8,
@@ -15913,11 +15909,7 @@
         "exit_ts": "2026-12-29 23:03 CET"
       }
     ],
-    "cooldowns": {
-      "LABL.MI": "2026-12-31",
-      "CURE.MI": "2026-12-31",
-      "EDOC.MI": "2026-12-31"
-    }
+    "cooldowns": {}
   },
   "crypto": {
     "positions": [
@@ -15932,7 +15924,7 @@
         "stop_loss": 158.602,
         "trailing_stop": 159.08,
         "current_gain_pct": -0.15,
-        "days_held": 9,
+        "days_held": 10,
         "pre_alert": false,
         "target_hit": false,
         "score": 40.3,
@@ -15941,7 +15933,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-29 23:03 CET",
         "peak_score": 42.1,
-        "days_in_buy1": 4,
+        "days_in_buy1": 5,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -18589,7 +18581,7 @@
         "stop_loss": 4.995,
         "trailing_stop": 5.122,
         "current_gain_pct": 1.62,
-        "days_held": 7,
+        "days_held": 8,
         "pre_alert": false,
         "target_hit": false,
         "score": 41.3,
@@ -18641,7 +18633,7 @@
         "stop_loss": 21.069,
         "trailing_stop": 21.073,
         "current_gain_pct": -0.73,
-        "days_held": 1,
+        "days_held": 2,
         "pre_alert": false,
         "target_hit": false,
         "score": 47.4,
@@ -20659,10 +20651,7 @@
         "exit_ts": "2026-12-29 16:40 CET"
       }
     ],
-    "cooldowns": {
-      "EMOVE.MI": "2026-12-31",
-      "ECAR.MI": "2026-12-31"
-    }
+    "cooldowns": {}
   },
   "infrastrutture": {
     "positions": [
@@ -20677,7 +20666,7 @@
         "stop_loss": 26.321,
         "trailing_stop": 26.321,
         "current_gain_pct": -1.1,
-        "days_held": 2,
+        "days_held": 3,
         "pre_alert": false,
         "target_hit": false,
         "score": 40.7,
@@ -20686,7 +20675,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 22:08 CET",
         "peak_score": 49.0,
-        "days_in_buy1": 1,
+        "days_in_buy1": 2,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -20731,7 +20720,7 @@
         "stop_loss": 340.232,
         "trailing_stop": 340.323,
         "current_gain_pct": -0.51,
-        "days_held": 2,
+        "days_held": 3,
         "pre_alert": false,
         "target_hit": false,
         "score": 32.4,
@@ -20740,7 +20729,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-28 18:34 CET",
         "peak_score": 33.9,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": false,
@@ -20777,7 +20766,7 @@
         "stop_loss": 9.717,
         "trailing_stop": 9.717,
         "current_gain_pct": -0.49,
-        "days_held": 0,
+        "days_held": 1,
         "pre_alert": false,
         "target_hit": false,
         "score": 45.5,
@@ -25314,7 +25303,7 @@
         "stop_loss": 158.856,
         "trailing_stop": 160.736,
         "current_gain_pct": 0.33,
-        "days_held": 6,
+        "days_held": 7,
         "pre_alert": false,
         "target_hit": false,
         "score": 27.6,
@@ -25356,7 +25345,7 @@
         "warning": null,
         "kama": 160.336,
         "k_pct": 1.37,
-        "weight_pct": 25.3
+        "weight_pct": 24.5
       },
       {
         "ticker": "METAJ.MI",
@@ -25369,10 +25358,10 @@
         "stop_loss": 16237.651,
         "trailing_stop": 16237.651,
         "current_gain_pct": -0.73,
-        "days_held": 0,
+        "days_held": 1,
         "pre_alert": false,
         "target_hit": false,
-        "score": 56.8,
+        "score": 54.8,
         "er": 1.0,
         "current_level": "BUY2",
         "buy_level": "BUY2",
@@ -25382,7 +25371,7 @@
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
-        "rvi_bullish": true,
+        "rvi_bullish": false,
         "perf7": 5.23,
         "perf30": 2.04,
         "stress_flags": [],
@@ -25400,7 +25389,7 @@
         "warning": null,
         "kama": 15802.734,
         "k_pct": 2.8,
-        "weight_pct": 52.2
+        "weight_pct": 48.6
       },
       {
         "ticker": "VEGI.MI",
@@ -25411,22 +25400,22 @@
         "current_price": 20.125,
         "target_price": 21.534,
         "stop_loss": 19.99,
-        "trailing_stop": 19.99,
+        "trailing_stop": 20.0,
         "current_gain_pct": 0.0,
-        "days_held": 0,
+        "days_held": 1,
         "pre_alert": false,
         "target_hit": false,
-        "score": 24.5,
+        "score": 30.3,
         "er": 0.4043,
         "current_level": "BUY1",
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 15:56 CET",
-        "peak_score": 24.5,
-        "days_in_buy1": 2,
+        "peak_score": 30.3,
+        "days_in_buy1": 3,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": false,
-        "rvi_bullish": false,
+        "rvi_bullish": true,
         "perf7": 0.5,
         "perf30": 3.35,
         "stress_flags": [],
@@ -25442,9 +25431,9 @@
           }
         ],
         "warning": null,
-        "kama": 20.007,
-        "k_pct": 0.59,
-        "weight_pct": 22.5
+        "kama": 20.06,
+        "k_pct": 0.33,
+        "weight_pct": 26.9
       }
     ],
     "history": [
@@ -30858,9 +30847,7 @@
         "exit_ts": "2026-12-29 16:40 CET"
       }
     ],
-    "cooldowns": {
-      "REMX.MI": "2026-12-31"
-    }
+    "cooldowns": {}
   },
   "digitale": {
     "positions": [
@@ -30875,7 +30862,7 @@
         "stop_loss": 21.122,
         "trailing_stop": 21.555,
         "current_gain_pct": 1.27,
-        "days_held": 7,
+        "days_held": 8,
         "pre_alert": false,
         "target_hit": false,
         "score": 38.9,
@@ -30884,7 +30871,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 15:56 CET",
         "peak_score": 46.3,
-        "days_in_buy1": 2,
+        "days_in_buy1": 3,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -30945,7 +30932,7 @@
         "stop_loss": 106.164,
         "trailing_stop": 108.393,
         "current_gain_pct": 0.87,
-        "days_held": 2,
+        "days_held": 3,
         "pre_alert": false,
         "target_hit": false,
         "score": 45.1,
@@ -30997,7 +30984,7 @@
         "stop_loss": 6.385,
         "trailing_stop": 6.385,
         "current_gain_pct": -1.55,
-        "days_held": 2,
+        "days_held": 3,
         "pre_alert": false,
         "target_hit": false,
         "score": 18.1,
@@ -31006,7 +30993,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-28 18:34 CET",
         "peak_score": 35.4,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "ROSSO",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -36193,7 +36180,7 @@
         "stop_loss": 34.123,
         "trailing_stop": 34.573,
         "current_gain_pct": 0.66,
-        "days_held": 7,
+        "days_held": 8,
         "pre_alert": false,
         "target_hit": false,
         "score": 34.4,
@@ -36247,7 +36234,7 @@
         "stop_loss": 26.713,
         "trailing_stop": 28.948,
         "current_gain_pct": 8.21,
-        "days_held": 2,
+        "days_held": 3,
         "pre_alert": false,
         "target_hit": true,
         "score": 53.1,
@@ -36291,7 +36278,7 @@
         "stop_loss": 20.684,
         "trailing_stop": 20.702,
         "current_gain_pct": -0.14,
-        "days_held": 2,
+        "days_held": 3,
         "pre_alert": false,
         "target_hit": false,
         "score": 35.3,
@@ -40526,7 +40513,7 @@
         "stop_loss": 26.003,
         "trailing_stop": 26.487,
         "current_gain_pct": 0.46,
-        "days_held": 7,
+        "days_held": 8,
         "pre_alert": false,
         "target_hit": false,
         "score": 33.2,
@@ -40535,7 +40522,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 15:56 CET",
         "peak_score": 46.6,
-        "days_in_buy1": 2,
+        "days_in_buy1": 3,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -40596,7 +40583,7 @@
         "stop_loss": 18.689,
         "trailing_stop": 18.996,
         "current_gain_pct": 0.55,
-        "days_held": 7,
+        "days_held": 8,
         "pre_alert": false,
         "target_hit": false,
         "score": 34.2,
@@ -40605,7 +40592,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 15:56 CET",
         "peak_score": 48.1,
-        "days_in_buy1": 2,
+        "days_in_buy1": 3,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -44177,7 +44164,7 @@
         "stop_loss": 85.433,
         "trailing_stop": 86.753,
         "current_gain_pct": -0.35,
-        "days_held": 2,
+        "days_held": 3,
         "pre_alert": false,
         "target_hit": false,
         "score": 26.6,
@@ -44219,7 +44206,7 @@
         "warning": null,
         "kama": 90.453,
         "k_pct": 1.25,
-        "weight_pct": 34.1
+        "weight_pct": 33.0
       },
       {
         "ticker": "USTEC.MI",
@@ -44230,28 +44217,26 @@
         "current_price": 19.36,
         "target_price": 20.726,
         "stop_loss": 19.136,
-        "trailing_stop": 19.136,
+        "trailing_stop": 19.143,
         "current_gain_pct": -0.05,
-        "days_held": 1,
+        "days_held": 2,
         "pre_alert": false,
         "target_hit": false,
-        "score": 51.4,
+        "score": 53.9,
         "er": 1.0,
-        "current_level": "BUY1",
-        "buy_level": "BUY1",
-        "level_ts": "2026-12-29 16:40 CET",
-        "peak_score": 51.5,
-        "days_in_buy1": 4,
+        "current_level": "BUY2",
+        "buy_level": "BUY2",
+        "level_ts": "2026-12-31 16:08 CET",
+        "peak_score": 53.9,
+        "days_in_buy1": 0,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": false,
         "rvi_bullish": true,
         "perf7": 7.07,
-        "perf30": -0.26,
-        "stress_flags": [
-          "AO negativo"
-        ],
-        "stress_score": 1,
+        "perf30": 1.86,
+        "stress_flags": [],
+        "stress_score": 0,
         "events": [
           {
             "ts": "2026-12-29 16:40 CET",
@@ -44260,12 +44245,20 @@
             "size_pct": 35,
             "score": 51.5,
             "er": 1.0
+          },
+          {
+            "ts": "2026-12-31 16:08 CET",
+            "level": "BUY2",
+            "reason": "Score 53.9\u226545 \u00b7 AO>0 \u00b7 ER 1.00\u22650.5 \u00b7 SAR bull",
+            "size_pct": 70,
+            "score": 53.9,
+            "er": 1.0
           }
         ],
         "warning": null,
-        "kama": 18.69,
-        "k_pct": 3.58,
-        "weight_pct": 65.9
+        "kama": 18.988,
+        "k_pct": 1.96,
+        "weight_pct": 67.0
       }
     ],
     "history": [
@@ -46794,9 +46787,7 @@
         "exit_ts": "2026-12-29 16:40 CET"
       }
     ],
-    "cooldowns": {
-      "FAMMWS.MI": "2026-12-31"
-    }
+    "cooldowns": {}
   },
   "altro": {
     "positions": [
@@ -46823,7 +46814,7 @@
         "perf7": 4.86,
         "perf30": 3.8,
         "warning": "Dati non disponibili",
-        "weight_pct": 40.0
+        "weight_pct": 41.9
       },
       {
         "ticker": "IVAI.MI",
@@ -46836,7 +46827,7 @@
         "stop_loss": 8.201,
         "trailing_stop": 8.349,
         "current_gain_pct": 0.44,
-        "days_held": 7,
+        "days_held": 8,
         "pre_alert": false,
         "target_hit": false,
         "score": 30.5,
@@ -46894,7 +46885,7 @@
         "warning": null,
         "kama": 8.522,
         "k_pct": 1.09,
-        "weight_pct": 24.9
+        "weight_pct": 26.1
       },
       {
         "ticker": "WMGT.MI",
@@ -46902,16 +46893,16 @@
         "entry_date": "2026-12-25",
         "entry_ts": "2026-12-25 21:27 CET",
         "entry_price": 33.345,
-        "current_price": 33.74,
+        "current_price": 34.06,
         "target_price": 35.679,
         "stop_loss": 32.286,
-        "trailing_stop": 32.715,
-        "current_gain_pct": 1.18,
-        "days_held": 5,
+        "trailing_stop": 33.069,
+        "current_gain_pct": 2.14,
+        "days_held": 6,
         "pre_alert": false,
         "target_hit": false,
-        "score": 42.9,
-        "er": 0.5129,
+        "score": 37.5,
+        "er": 0.6043,
         "current_level": "EXIT2",
         "buy_level": "EXIT2",
         "level_ts": "2026-12-29 16:40 CET",
@@ -46921,8 +46912,8 @@
         "sar_bullish": true,
         "vortex_bullish": false,
         "rvi_bullish": true,
-        "perf7": 6.77,
-        "perf30": 3.26,
+        "perf7": 7.87,
+        "perf30": 7.75,
         "stress_flags": [],
         "stress_score": 0,
         "events": [
@@ -46944,9 +46935,9 @@
           }
         ],
         "warning": null,
-        "kama": 33.066,
-        "k_pct": 2.04,
-        "weight_pct": 35.0
+        "kama": 33.142,
+        "k_pct": 2.77,
+        "weight_pct": 32.1
       }
     ],
     "history": [
