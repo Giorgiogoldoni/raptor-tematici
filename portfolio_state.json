@@ -62,7 +62,7 @@
         "stop_loss": 11.432,
         "trailing_stop": 11.588,
         "current_gain_pct": 1.35,
-        "days_held": 2,
+        "days_held": 3,
         "pre_alert": false,
         "target_hit": false,
         "score": 52.5,
@@ -2177,130 +2177,6 @@
   "difesa": {
     "positions": [
       {
-        "ticker": "DFNS.MI",
-        "name": "HANetf Future of Defence ETF",
-        "entry_date": "2026-12-03",
-        "entry_ts": "2026-12-03 09:47 CET",
-        "entry_price": 53.24,
-        "current_price": 58.49,
-        "target_price": 56.967,
-        "stop_loss": 51.448,
-        "trailing_stop": 56.953,
-        "current_gain_pct": 9.86,
-        "days_held": 28,
-        "pre_alert": false,
-        "target_hit": true,
-        "score": 45.2,
-        "er": 0.4658,
-        "current_level": "BUY1",
-        "buy_level": "BUY1",
-        "level_ts": "2026-12-28 18:34 CET",
-        "peak_score": 50.8,
-        "days_in_buy1": 7,
-        "trend": "VERDE",
-        "sar_bullish": true,
-        "vortex_bullish": true,
-        "rvi_bullish": false,
-        "perf7": 9.23,
-        "perf30": 17.79,
-        "stress_flags": [],
-        "stress_score": 0,
-        "events": [
-          {
-            "ts": "2026-12-03 09:47 CET",
-            "level": "BUY2",
-            "reason": "Score 47.4\u226545 \u00b7 AO>0 \u00b7 ER 0.50\u22650.5 \u00b7 SAR bull",
-            "size_pct": 70,
-            "score": 47.4,
-            "er": 0.5
-          },
-          {
-            "ts": "2026-12-04 07:57 CET",
-            "level": "DOWNGRADE_BUY1",
-            "reason": "BUY2\u2192BUY1: Score 44.7<45 \u00b7 ER 0.46<0.5",
-            "size_pct": 75,
-            "score": 44.7,
-            "er": 0.46
-          },
-          {
-            "ts": "2026-12-04 16:48 CET",
-            "level": "BUY2",
-            "reason": "Score 50.1\u226545 \u00b7 AO>0 \u00b7 ER 0.73\u22650.5 \u00b7 SAR bull",
-            "size_pct": 70,
-            "score": 50.1,
-            "er": 0.73
-          },
-          {
-            "ts": "2026-12-07 21:36 CET",
-            "level": "DOWNGRADE_BUY1",
-            "reason": "BUY2\u2192BUY1: Score 43.9<45",
-            "size_pct": 75,
-            "score": 43.9,
-            "er": 0.57
-          },
-          {
-            "ts": "2026-12-09 23:11 CET",
-            "level": "BUY2",
-            "reason": "Score 50.8\u226545 \u00b7 AO>0 \u00b7 ER 0.75\u22650.5 \u00b7 SAR bull",
-            "size_pct": 70,
-            "score": 50.8,
-            "er": 0.75
-          },
-          {
-            "ts": "2026-12-16 03:51 CET",
-            "level": "DOWNGRADE_BUY1",
-            "reason": "BUY2\u2192BUY1: Score 33.7<45",
-            "size_pct": 75,
-            "score": 33.7,
-            "er": 0.53
-          },
-          {
-            "ts": "2026-12-16 18:50 CET",
-            "level": "EXIT2",
-            "reason": "Score -29pt (51\u219222) \u00b7 ER 0.16<0.4",
-            "size_pct": 75,
-            "score": 21.5,
-            "er": 0.16
-          },
-          {
-            "ts": "2026-12-22 15:51 CET",
-            "level": "BUY1",
-            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.40>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
-            "size_pct": 35,
-            "score": 42.1,
-            "er": 0.4
-          },
-          {
-            "ts": "2026-12-22 21:43 CET",
-            "level": "EXIT2",
-            "reason": "Score -9pt (51\u219242) \u00b7 ER 0.39<0.4",
-            "size_pct": 75,
-            "score": 41.5,
-            "er": 0.39
-          },
-          {
-            "ts": "2026-12-23 15:42 CET",
-            "level": "BUY2",
-            "reason": "Score 46.1\u226545 \u00b7 AO>0 \u00b7 ER 0.55\u22650.5 \u00b7 SAR bull",
-            "size_pct": 70,
-            "score": 46.1,
-            "er": 0.55
-          },
-          {
-            "ts": "2026-12-28 18:34 CET",
-            "level": "DOWNGRADE_BUY1",
-            "reason": "BUY2\u2192BUY1: ER 0.42<0.5",
-            "size_pct": 75,
-            "score": 45.5,
-            "er": 0.42
-          }
-        ],
-        "warning": null,
-        "kama": 57.462,
-        "k_pct": 1.79,
-        "weight_pct": 34.7
-      },
-      {
         "ticker": "VPN.MI",
         "name": "Global X Data Center ETF",
         "entry_date": "2026-12-18",
@@ -2311,7 +2187,7 @@
         "stop_loss": 20.234,
         "trailing_stop": 20.906,
         "current_gain_pct": 0.96,
-        "days_held": 13,
+        "days_held": 14,
         "pre_alert": false,
         "target_hit": false,
         "score": 31.4,
@@ -2320,7 +2196,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 15:55 CET",
         "peak_score": 47.6,
-        "days_in_buy1": 4,
+        "days_in_buy1": 5,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -2392,7 +2268,7 @@
         "warning": null,
         "kama": 21.014,
         "k_pct": 0.53,
-        "weight_pct": 24.1
+        "weight_pct": 22.7
       },
       {
         "ticker": "ICBR.MI",
@@ -2405,7 +2281,7 @@
         "stop_loss": 8.932,
         "trailing_stop": 9.703,
         "current_gain_pct": 8.4,
-        "days_held": 3,
+        "days_held": 4,
         "pre_alert": false,
         "target_hit": true,
         "score": 53.8,
@@ -2436,7 +2312,51 @@
         "warning": null,
         "kama": 9.652,
         "k_pct": 4.46,
-        "weight_pct": 41.3
+        "weight_pct": 38.9
+      },
+      {
+        "ticker": "ISPY.MI",
+        "name": "L&G Cyber Security UCITS ETF",
+        "entry_date": "2027-01-01",
+        "entry_ts": "2027-01-01 16:39 CET",
+        "entry_price": 62.71,
+        "current_price": 62.71,
+        "target_price": 67.1,
+        "stop_loss": 59.655,
+        "trailing_stop": 59.655,
+        "current_gain_pct": 0.0,
+        "days_held": 0,
+        "pre_alert": false,
+        "target_hit": false,
+        "score": 53.0,
+        "er": 0.8993,
+        "current_level": "BUY2",
+        "buy_level": "BUY2",
+        "level_ts": "2027-01-01 16:39 CET",
+        "peak_score": 53.0,
+        "days_in_buy1": 0,
+        "trend": "VERDE",
+        "sar_bullish": true,
+        "vortex_bullish": true,
+        "rvi_bullish": true,
+        "perf7": 22.72,
+        "perf30": 52.65,
+        "stress_flags": [],
+        "stress_score": 0,
+        "events": [
+          {
+            "ts": "2027-01-01 16:39 CET",
+            "level": "BUY2",
+            "reason": "Score 53.0\u226545 \u00b7 AO>0 \u00b7 ER 0.90\u22650.5 \u00b7 SAR bull",
+            "size_pct": 70,
+            "score": 53.0,
+            "er": 0.9
+          }
+        ],
+        "warning": null,
+        "kama": 59.845,
+        "k_pct": 4.79,
+        "weight_pct": 38.4
       }
     ],
     "history": [
@@ -5931,9 +5851,149 @@
         "final_gain_pct": 2.28,
         "exit_date": "2026-12-28",
         "exit_ts": "2026-12-28 18:34 CET"
+      },
+      {
+        "ticker": "DFNS.MI",
+        "name": "HANetf Future of Defence ETF",
+        "entry_date": "2026-12-03",
+        "entry_ts": "2026-12-03 09:47 CET",
+        "entry_price": 53.24,
+        "current_price": 58.49,
+        "target_price": 56.967,
+        "stop_loss": 51.448,
+        "trailing_stop": 56.953,
+        "current_gain_pct": 9.86,
+        "days_held": 28,
+        "pre_alert": false,
+        "target_hit": true,
+        "score": 45.2,
+        "er": 0.4658,
+        "current_level": "BUY1",
+        "buy_level": "BUY1",
+        "level_ts": "2026-12-28 18:34 CET",
+        "peak_score": 50.8,
+        "days_in_buy1": 7,
+        "trend": "VERDE",
+        "sar_bullish": true,
+        "vortex_bullish": true,
+        "rvi_bullish": false,
+        "perf7": 9.23,
+        "perf30": 17.79,
+        "stress_flags": [],
+        "stress_score": 0,
+        "events": [
+          {
+            "ts": "2026-12-03 09:47 CET",
+            "level": "BUY2",
+            "reason": "Score 47.4\u226545 \u00b7 AO>0 \u00b7 ER 0.50\u22650.5 \u00b7 SAR bull",
+            "size_pct": 70,
+            "score": 47.4,
+            "er": 0.5
+          },
+          {
+            "ts": "2026-12-04 07:57 CET",
+            "level": "DOWNGRADE_BUY1",
+            "reason": "BUY2\u2192BUY1: Score 44.7<45 \u00b7 ER 0.46<0.5",
+            "size_pct": 75,
+            "score": 44.7,
+            "er": 0.46
+          },
+          {
+            "ts": "2026-12-04 16:48 CET",
+            "level": "BUY2",
+            "reason": "Score 50.1\u226545 \u00b7 AO>0 \u00b7 ER 0.73\u22650.5 \u00b7 SAR bull",
+            "size_pct": 70,
+            "score": 50.1,
+            "er": 0.73
+          },
+          {
+            "ts": "2026-12-07 21:36 CET",
+            "level": "DOWNGRADE_BUY1",
+            "reason": "BUY2\u2192BUY1: Score 43.9<45",
+            "size_pct": 75,
+            "score": 43.9,
+            "er": 0.57
+          },
+          {
+            "ts": "2026-12-09 23:11 CET",
+            "level": "BUY2",
+            "reason": "Score 50.8\u226545 \u00b7 AO>0 \u00b7 ER 0.75\u22650.5 \u00b7 SAR bull",
+            "size_pct": 70,
+            "score": 50.8,
+            "er": 0.75
+          },
+          {
+            "ts": "2026-12-16 03:51 CET",
+            "level": "DOWNGRADE_BUY1",
+            "reason": "BUY2\u2192BUY1: Score 33.7<45",
+            "size_pct": 75,
+            "score": 33.7,
+            "er": 0.53
+          },
+          {
+            "ts": "2026-12-16 18:50 CET",
+            "level": "EXIT2",
+            "reason": "Score -29pt (51\u219222) \u00b7 ER 0.16<0.4",
+            "size_pct": 75,
+            "score": 21.5,
+            "er": 0.16
+          },
+          {
+            "ts": "2026-12-22 15:51 CET",
+            "level": "BUY1",
+            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.40>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
+            "size_pct": 35,
+            "score": 42.1,
+            "er": 0.4
+          },
+          {
+            "ts": "2026-12-22 21:43 CET",
+            "level": "EXIT2",
+            "reason": "Score -9pt (51\u219242) \u00b7 ER 0.39<0.4",
+            "size_pct": 75,
+            "score": 41.5,
+            "er": 0.39
+          },
+          {
+            "ts": "2026-12-23 15:42 CET",
+            "level": "BUY2",
+            "reason": "Score 46.1\u226545 \u00b7 AO>0 \u00b7 ER 0.55\u22650.5 \u00b7 SAR bull",
+            "size_pct": 70,
+            "score": 46.1,
+            "er": 0.55
+          },
+          {
+            "ts": "2026-12-28 18:34 CET",
+            "level": "DOWNGRADE_BUY1",
+            "reason": "BUY2\u2192BUY1: ER 0.42<0.5",
+            "size_pct": 75,
+            "score": 45.5,
+            "er": 0.42
+          },
+          {
+            "ts": "2027-01-01 16:39 CET",
+            "level": "EXIT1b",
+            "reason": "Time stop: 8gg in BUY1",
+            "size_pct": 100,
+            "score": 45.2,
+            "er": 0.47
+          }
+        ],
+        "warning": null,
+        "kama": 57.462,
+        "k_pct": 1.79,
+        "weight_pct": 34.7,
+        "exit_level": "EXIT1b",
+        "exit_reason": "Time stop: 8gg in BUY1",
+        "exit_price": 58.49,
+        "final_gain_pct": 9.86,
+        "exit_date": "2027-01-01",
+        "exit_ts": "2027-01-01 16:39 CET"
       }
     ],
-    "cooldowns": {}
+    "cooldowns": {
+      "DFNS.MI": "2027-01-03"
+    }
   },
   "energia": {
     "positions": [
@@ -5948,7 +6008,7 @@
         "stop_loss": 65.433,
         "trailing_stop": 66.392,
         "current_gain_pct": 0.64,
-        "days_held": 8,
+        "days_held": 9,
         "pre_alert": false,
         "target_hit": false,
         "score": 33.6,
@@ -5957,7 +6017,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-29 23:03 CET",
         "peak_score": 49.7,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -6018,7 +6078,7 @@
         "stop_loss": 35.533,
         "trailing_stop": 36.012,
         "current_gain_pct": -0.43,
-        "days_held": 8,
+        "days_held": 9,
         "pre_alert": false,
         "target_hit": false,
         "score": 31.4,
@@ -6073,7 +6133,7 @@
         "stop_loss": 10.474,
         "trailing_stop": 10.474,
         "current_gain_pct": -0.42,
-        "days_held": 2,
+        "days_held": 3,
         "pre_alert": false,
         "target_hit": false,
         "score": 50.6,
@@ -11497,7 +11557,7 @@
         "stop_loss": 17.182,
         "trailing_stop": 17.34,
         "current_gain_pct": 0.82,
-        "days_held": 2,
+        "days_held": 3,
         "pre_alert": false,
         "target_hit": false,
         "score": 37.7,
@@ -11506,7 +11566,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 15:56 CET",
         "peak_score": 47.4,
-        "days_in_buy1": 4,
+        "days_in_buy1": 5,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -11551,7 +11611,7 @@
         "stop_loss": 10.646,
         "trailing_stop": 10.646,
         "current_gain_pct": -0.68,
-        "days_held": 1,
+        "days_held": 2,
         "pre_alert": false,
         "target_hit": false,
         "score": 45.8,
@@ -15924,7 +15984,7 @@
         "stop_loss": 158.602,
         "trailing_stop": 159.08,
         "current_gain_pct": -0.15,
-        "days_held": 10,
+        "days_held": 11,
         "pre_alert": false,
         "target_hit": false,
         "score": 40.3,
@@ -15933,7 +15993,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-29 23:03 CET",
         "peak_score": 42.1,
-        "days_in_buy1": 6,
+        "days_in_buy1": 7,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -18581,7 +18641,7 @@
         "stop_loss": 4.995,
         "trailing_stop": 5.122,
         "current_gain_pct": 1.62,
-        "days_held": 8,
+        "days_held": 9,
         "pre_alert": false,
         "target_hit": false,
         "score": 41.3,
@@ -18633,7 +18693,7 @@
         "stop_loss": 21.069,
         "trailing_stop": 21.073,
         "current_gain_pct": -0.73,
-        "days_held": 2,
+        "days_held": 3,
         "pre_alert": false,
         "target_hit": false,
         "score": 47.4,
@@ -20666,7 +20726,7 @@
         "stop_loss": 26.321,
         "trailing_stop": 26.321,
         "current_gain_pct": -1.1,
-        "days_held": 3,
+        "days_held": 4,
         "pre_alert": false,
         "target_hit": false,
         "score": 40.7,
@@ -20675,7 +20735,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 22:08 CET",
         "peak_score": 49.0,
-        "days_in_buy1": 3,
+        "days_in_buy1": 4,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -20707,53 +20767,7 @@
         "warning": null,
         "kama": 26.376,
         "k_pct": 0.36,
-        "weight_pct": 34.3
-      },
-      {
-        "ticker": "EPRE.MI",
-        "name": "SPDR Global Real Estate ETF",
-        "entry_date": "2026-12-28",
-        "entry_ts": "2026-12-28 18:34 CET",
-        "entry_price": 343.55,
-        "current_price": 341.8,
-        "target_price": 367.599,
-        "stop_loss": 340.232,
-        "trailing_stop": 340.323,
-        "current_gain_pct": -0.51,
-        "days_held": 3,
-        "pre_alert": false,
-        "target_hit": false,
-        "score": 32.4,
-        "er": 0.3231,
-        "current_level": "BUY1",
-        "buy_level": "BUY1",
-        "level_ts": "2026-12-28 18:34 CET",
-        "peak_score": 33.9,
-        "days_in_buy1": 7,
-        "trend": "VERDE",
-        "sar_bullish": true,
-        "vortex_bullish": false,
-        "rvi_bullish": true,
-        "perf7": 3.2,
-        "perf30": 3.92,
-        "stress_flags": [
-          "ER<0.4"
-        ],
-        "stress_score": 1,
-        "events": [
-          {
-            "ts": "2026-12-28 18:34 CET",
-            "level": "BUY1",
-            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.38>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
-            "size_pct": 35,
-            "score": 30.3,
-            "er": 0.38
-          }
-        ],
-        "warning": null,
-        "kama": 341.006,
-        "k_pct": 0.23,
-        "weight_pct": 27.3
+        "weight_pct": 47.2
       },
       {
         "ticker": "CITY.MI",
@@ -20766,7 +20780,7 @@
         "stop_loss": 9.717,
         "trailing_stop": 9.717,
         "current_gain_pct": -0.49,
-        "days_held": 1,
+        "days_held": 2,
         "pre_alert": false,
         "target_hit": false,
         "score": 45.5,
@@ -20797,7 +20811,7 @@
         "warning": null,
         "kama": 9.773,
         "k_pct": 0.73,
-        "weight_pct": 38.4
+        "weight_pct": 52.8
       }
     ],
     "history": [
@@ -25284,10 +25298,70 @@
         "final_gain_pct": 2.13,
         "exit_date": "2026-12-30",
         "exit_ts": "2026-12-30 15:56 CET"
+      },
+      {
+        "ticker": "EPRE.MI",
+        "name": "SPDR Global Real Estate ETF",
+        "entry_date": "2026-12-28",
+        "entry_ts": "2026-12-28 18:34 CET",
+        "entry_price": 343.55,
+        "current_price": 341.8,
+        "target_price": 367.599,
+        "stop_loss": 340.232,
+        "trailing_stop": 340.323,
+        "current_gain_pct": -0.51,
+        "days_held": 3,
+        "pre_alert": false,
+        "target_hit": false,
+        "score": 32.4,
+        "er": 0.3231,
+        "current_level": "BUY1",
+        "buy_level": "BUY1",
+        "level_ts": "2026-12-28 18:34 CET",
+        "peak_score": 33.9,
+        "days_in_buy1": 7,
+        "trend": "VERDE",
+        "sar_bullish": true,
+        "vortex_bullish": false,
+        "rvi_bullish": true,
+        "perf7": 3.2,
+        "perf30": 3.92,
+        "stress_flags": [
+          "ER<0.4"
+        ],
+        "stress_score": 1,
+        "events": [
+          {
+            "ts": "2026-12-28 18:34 CET",
+            "level": "BUY1",
+            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.38>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
+            "size_pct": 35,
+            "score": 30.3,
+            "er": 0.38
+          },
+          {
+            "ts": "2027-01-01 16:40 CET",
+            "level": "EXIT1b",
+            "reason": "Time stop: 8gg in BUY1",
+            "size_pct": 100,
+            "score": 32.4,
+            "er": 0.32
+          }
+        ],
+        "warning": null,
+        "kama": 341.006,
+        "k_pct": 0.23,
+        "weight_pct": 27.3,
+        "exit_level": "EXIT1b",
+        "exit_reason": "Time stop: 8gg in BUY1",
+        "exit_price": 341.8,
+        "final_gain_pct": -0.51,
+        "exit_date": "2027-01-01",
+        "exit_ts": "2027-01-01 16:40 CET"
       }
     ],
     "cooldowns": {
-      "SCITY.MI": "2027-01-01"
+      "EPRE.MI": "2027-01-03"
     }
   },
   "risorse": {
@@ -25303,7 +25377,7 @@
         "stop_loss": 158.856,
         "trailing_stop": 160.736,
         "current_gain_pct": 0.33,
-        "days_held": 7,
+        "days_held": 8,
         "pre_alert": false,
         "target_hit": false,
         "score": 27.6,
@@ -25358,7 +25432,7 @@
         "stop_loss": 16237.651,
         "trailing_stop": 16237.651,
         "current_gain_pct": -0.73,
-        "days_held": 1,
+        "days_held": 2,
         "pre_alert": false,
         "target_hit": false,
         "score": 54.8,
@@ -25402,7 +25476,7 @@
         "stop_loss": 19.99,
         "trailing_stop": 20.0,
         "current_gain_pct": 0.0,
-        "days_held": 1,
+        "days_held": 2,
         "pre_alert": false,
         "target_hit": false,
         "score": 30.3,
@@ -25411,7 +25485,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 15:56 CET",
         "peak_score": 30.3,
-        "days_in_buy1": 4,
+        "days_in_buy1": 5,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": false,
@@ -30862,7 +30936,7 @@
         "stop_loss": 21.122,
         "trailing_stop": 21.555,
         "current_gain_pct": 1.27,
-        "days_held": 8,
+        "days_held": 9,
         "pre_alert": false,
         "target_hit": false,
         "score": 38.9,
@@ -30871,7 +30945,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 15:56 CET",
         "peak_score": 46.3,
-        "days_in_buy1": 4,
+        "days_in_buy1": 5,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -30919,7 +30993,7 @@
         "warning": null,
         "kama": 21.44,
         "k_pct": 2.66,
-        "weight_pct": 38.1
+        "weight_pct": 46.3
       },
       {
         "ticker": "XMOV.MI",
@@ -30932,7 +31006,7 @@
         "stop_loss": 106.164,
         "trailing_stop": 108.393,
         "current_gain_pct": 0.87,
-        "days_held": 3,
+        "days_held": 4,
         "pre_alert": false,
         "target_hit": false,
         "score": 45.1,
@@ -30971,54 +31045,7 @@
         "warning": null,
         "kama": 107.738,
         "k_pct": 1.71,
-        "weight_pct": 44.2
-      },
-      {
-        "ticker": "FINX.MI",
-        "name": "Global X FinTech ETF",
-        "entry_date": "2026-12-28",
-        "entry_ts": "2026-12-28 18:34 CET",
-        "entry_price": 6.522,
-        "current_price": 6.421,
-        "target_price": 6.979,
-        "stop_loss": 6.385,
-        "trailing_stop": 6.385,
-        "current_gain_pct": -1.55,
-        "days_held": 3,
-        "pre_alert": false,
-        "target_hit": false,
-        "score": 18.1,
-        "er": 0.4635,
-        "current_level": "BUY1",
-        "buy_level": "BUY1",
-        "level_ts": "2026-12-28 18:34 CET",
-        "peak_score": 35.4,
-        "days_in_buy1": 7,
-        "trend": "ROSSO",
-        "sar_bullish": true,
-        "vortex_bullish": true,
-        "rvi_bullish": true,
-        "perf7": 2.85,
-        "perf30": -6.11,
-        "stress_flags": [
-          "AO negativo",
-          "Score -17pt dal picco"
-        ],
-        "stress_score": 2,
-        "events": [
-          {
-            "ts": "2026-12-28 18:34 CET",
-            "level": "BUY1",
-            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.37>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
-            "size_pct": 35,
-            "score": 28.0,
-            "er": 0.37
-          }
-        ],
-        "warning": null,
-        "kama": 6.41,
-        "k_pct": 0.17,
-        "weight_pct": 17.7
+        "weight_pct": 53.7
       }
     ],
     "history": [
@@ -36163,9 +36190,72 @@
         "final_gain_pct": 5.35,
         "exit_date": "2026-12-28",
         "exit_ts": "2026-12-28 18:34 CET"
+      },
+      {
+        "ticker": "FINX.MI",
+        "name": "Global X FinTech ETF",
+        "entry_date": "2026-12-28",
+        "entry_ts": "2026-12-28 18:34 CET",
+        "entry_price": 6.522,
+        "current_price": 6.421,
+        "target_price": 6.979,
+        "stop_loss": 6.385,
+        "trailing_stop": 6.385,
+        "current_gain_pct": -1.55,
+        "days_held": 3,
+        "pre_alert": false,
+        "target_hit": false,
+        "score": 18.1,
+        "er": 0.4635,
+        "current_level": "BUY1",
+        "buy_level": "BUY1",
+        "level_ts": "2026-12-28 18:34 CET",
+        "peak_score": 35.4,
+        "days_in_buy1": 7,
+        "trend": "ROSSO",
+        "sar_bullish": true,
+        "vortex_bullish": true,
+        "rvi_bullish": true,
+        "perf7": 2.85,
+        "perf30": -6.11,
+        "stress_flags": [
+          "AO negativo",
+          "Score -17pt dal picco"
+        ],
+        "stress_score": 2,
+        "events": [
+          {
+            "ts": "2026-12-28 18:34 CET",
+            "level": "BUY1",
+            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.37>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
+            "size_pct": 35,
+            "score": 28.0,
+            "er": 0.37
+          },
+          {
+            "ts": "2027-01-01 16:40 CET",
+            "level": "EXIT1b",
+            "reason": "Time stop: 8gg in BUY1",
+            "size_pct": 100,
+            "score": 18.1,
+            "er": 0.46
+          }
+        ],
+        "warning": null,
+        "kama": 6.41,
+        "k_pct": 0.17,
+        "weight_pct": 17.7,
+        "exit_level": "EXIT1b",
+        "exit_reason": "Time stop: 8gg in BUY1",
+        "exit_price": 6.421,
+        "final_gain_pct": -1.55,
+        "exit_date": "2027-01-01",
+        "exit_ts": "2027-01-01 16:40 CET"
       }
     ],
-    "cooldowns": {}
+    "cooldowns": {
+      "FINX.MI": "2027-01-03"
+    }
   },
   "media": {
     "positions": [
@@ -36180,7 +36270,7 @@
         "stop_loss": 34.123,
         "trailing_stop": 34.573,
         "current_gain_pct": 0.66,
-        "days_held": 8,
+        "days_held": 9,
         "pre_alert": false,
         "target_hit": false,
         "score": 34.4,
@@ -36234,7 +36324,7 @@
         "stop_loss": 26.713,
         "trailing_stop": 28.948,
         "current_gain_pct": 8.21,
-        "days_held": 3,
+        "days_held": 4,
         "pre_alert": false,
         "target_hit": true,
         "score": 53.1,
@@ -36278,7 +36368,7 @@
         "stop_loss": 20.684,
         "trailing_stop": 20.702,
         "current_gain_pct": -0.14,
-        "days_held": 3,
+        "days_held": 4,
         "pre_alert": false,
         "target_hit": false,
         "score": 35.3,
@@ -40513,7 +40603,7 @@
         "stop_loss": 26.003,
         "trailing_stop": 26.487,
         "current_gain_pct": 0.46,
-        "days_held": 8,
+        "days_held": 9,
         "pre_alert": false,
         "target_hit": false,
         "score": 33.2,
@@ -40522,7 +40612,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 15:56 CET",
         "peak_score": 46.6,
-        "days_in_buy1": 4,
+        "days_in_buy1": 5,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -40570,7 +40660,7 @@
         "warning": null,
         "kama": 26.82,
         "k_pct": 1.06,
-        "weight_pct": 49.3
+        "weight_pct": 29.0
       },
       {
         "ticker": "BOTZ.MI",
@@ -40583,7 +40673,7 @@
         "stop_loss": 18.689,
         "trailing_stop": 18.996,
         "current_gain_pct": 0.55,
-        "days_held": 8,
+        "days_held": 9,
         "pre_alert": false,
         "target_hit": false,
         "score": 34.2,
@@ -40592,7 +40682,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 15:56 CET",
         "peak_score": 48.1,
-        "days_in_buy1": 4,
+        "days_in_buy1": 5,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -40640,7 +40730,51 @@
         "warning": null,
         "kama": 19.153,
         "k_pct": 1.33,
-        "weight_pct": 50.7
+        "weight_pct": 29.9
+      },
+      {
+        "ticker": "WGRO.MI",
+        "name": "WisdomTree Global Growth ETF",
+        "entry_date": "2027-01-01",
+        "entry_ts": "2027-01-01 16:40 CET",
+        "entry_price": 28.29,
+        "current_price": 28.29,
+        "target_price": 30.27,
+        "stop_loss": 27.865,
+        "trailing_stop": 27.865,
+        "current_gain_pct": 0.0,
+        "days_held": 0,
+        "pre_alert": false,
+        "target_hit": false,
+        "score": 46.9,
+        "er": 0.7691,
+        "current_level": "BUY2",
+        "buy_level": "BUY2",
+        "level_ts": "2027-01-01 16:40 CET",
+        "peak_score": 46.9,
+        "days_in_buy1": 0,
+        "trend": "GRIGIO",
+        "sar_bullish": true,
+        "vortex_bullish": false,
+        "rvi_bullish": true,
+        "perf7": 5.78,
+        "perf30": 2.3,
+        "stress_flags": [],
+        "stress_score": 0,
+        "events": [
+          {
+            "ts": "2027-01-01 16:40 CET",
+            "level": "BUY2",
+            "reason": "Score 46.9\u226545 \u00b7 AO>0 \u00b7 ER 0.77\u22650.5 \u00b7 SAR bull",
+            "size_pct": 70,
+            "score": 46.9,
+            "er": 0.77
+          }
+        ],
+        "warning": null,
+        "kama": 27.757,
+        "k_pct": 1.92,
+        "weight_pct": 41.0
       }
     ],
     "history": [
@@ -44147,9 +44281,7 @@
         "exit_ts": "2026-12-30 15:56 CET"
       }
     ],
-    "cooldowns": {
-      "WGRO.MI": "2027-01-01"
-    }
+    "cooldowns": {}
   },
   "semiconduttori": {
     "positions": [
@@ -44164,7 +44296,7 @@
         "stop_loss": 85.433,
         "trailing_stop": 86.753,
         "current_gain_pct": -0.35,
-        "days_held": 3,
+        "days_held": 4,
         "pre_alert": false,
         "target_hit": false,
         "score": 26.6,
@@ -44219,7 +44351,7 @@
         "stop_loss": 19.136,
         "trailing_stop": 19.143,
         "current_gain_pct": -0.05,
-        "days_held": 2,
+        "days_held": 3,
         "pre_alert": false,
         "target_hit": false,
         "score": 53.9,
@@ -46827,7 +46959,7 @@
         "stop_loss": 8.201,
         "trailing_stop": 8.349,
         "current_gain_pct": 0.44,
-        "days_held": 8,
+        "days_held": 9,
         "pre_alert": false,
         "target_hit": false,
         "score": 30.5,
@@ -46898,7 +47030,7 @@
         "stop_loss": 32.286,
         "trailing_stop": 33.069,
         "current_gain_pct": 2.14,
-        "days_held": 6,
+        "days_held": 7,
         "pre_alert": false,
         "target_hit": false,
         "score": 37.5,
