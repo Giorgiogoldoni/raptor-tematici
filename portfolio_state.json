@@ -2196,7 +2196,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 15:55 CET",
         "peak_score": 47.6,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -6017,7 +6017,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-29 23:03 CET",
         "peak_score": 49.7,
-        "days_in_buy1": 6,
+        "days_in_buy1": 7,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -11566,7 +11566,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 15:56 CET",
         "peak_score": 47.4,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -15972,68 +15972,7 @@
     "cooldowns": {}
   },
   "crypto": {
-    "positions": [
-      {
-        "ticker": "BTECH.MI",
-        "name": "iShares Blockchain Technology ETF",
-        "entry_date": "2026-12-21",
-        "entry_ts": "2026-12-21 17:43 CET",
-        "entry_price": 163.17,
-        "current_price": 162.93,
-        "target_price": 174.592,
-        "stop_loss": 158.602,
-        "trailing_stop": 159.08,
-        "current_gain_pct": -0.15,
-        "days_held": 11,
-        "pre_alert": false,
-        "target_hit": false,
-        "score": 40.3,
-        "er": 0.6669,
-        "current_level": "BUY1",
-        "buy_level": "BUY1",
-        "level_ts": "2026-12-29 23:03 CET",
-        "peak_score": 42.1,
-        "days_in_buy1": 7,
-        "trend": "VERDE",
-        "sar_bullish": true,
-        "vortex_bullish": true,
-        "rvi_bullish": true,
-        "perf7": 2.14,
-        "perf30": 7.54,
-        "stress_flags": [],
-        "stress_score": 0,
-        "events": [
-          {
-            "ts": "2026-12-21 17:43 CET",
-            "level": "BUY1",
-            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.37>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
-            "size_pct": 35,
-            "score": 39.3,
-            "er": 0.37
-          },
-          {
-            "ts": "2026-12-22 00:29 CET",
-            "level": "EXIT2",
-            "reason": "Score -15pt (39\u219224) \u00b7 ER 0.08<0.4",
-            "size_pct": 75,
-            "score": 24.5,
-            "er": 0.08
-          },
-          {
-            "ts": "2026-12-29 23:03 CET",
-            "level": "BUY1",
-            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.67>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
-            "size_pct": 35,
-            "score": 42.1,
-            "er": 0.67
-          }
-        ],
-        "warning": null,
-        "kama": 160.949,
-        "k_pct": 1.23,
-        "weight_pct": 100.0
-      }
-    ],
+    "positions": [],
     "history": [
       {
         "ticker": "BTC.MI",
@@ -18624,9 +18563,85 @@
         "final_gain_pct": -3.11,
         "exit_date": "2026-12-12",
         "exit_ts": "2026-12-12 01:16 CET"
+      },
+      {
+        "ticker": "BTECH.MI",
+        "name": "iShares Blockchain Technology ETF",
+        "entry_date": "2026-12-21",
+        "entry_ts": "2026-12-21 17:43 CET",
+        "entry_price": 163.17,
+        "current_price": 162.93,
+        "target_price": 174.592,
+        "stop_loss": 158.602,
+        "trailing_stop": 159.08,
+        "current_gain_pct": -0.15,
+        "days_held": 11,
+        "pre_alert": false,
+        "target_hit": false,
+        "score": 40.3,
+        "er": 0.6669,
+        "current_level": "BUY1",
+        "buy_level": "BUY1",
+        "level_ts": "2026-12-29 23:03 CET",
+        "peak_score": 42.1,
+        "days_in_buy1": 7,
+        "trend": "VERDE",
+        "sar_bullish": true,
+        "vortex_bullish": true,
+        "rvi_bullish": true,
+        "perf7": 2.14,
+        "perf30": 7.54,
+        "stress_flags": [],
+        "stress_score": 0,
+        "events": [
+          {
+            "ts": "2026-12-21 17:43 CET",
+            "level": "BUY1",
+            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.37>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
+            "size_pct": 35,
+            "score": 39.3,
+            "er": 0.37
+          },
+          {
+            "ts": "2026-12-22 00:29 CET",
+            "level": "EXIT2",
+            "reason": "Score -15pt (39\u219224) \u00b7 ER 0.08<0.4",
+            "size_pct": 75,
+            "score": 24.5,
+            "er": 0.08
+          },
+          {
+            "ts": "2026-12-29 23:03 CET",
+            "level": "BUY1",
+            "reason": "KAMA cross\u22645 barre \u00b7 ER 0.67>0.35 \u00b7 SAR bull \u00b7 AO migliorante",
+            "size_pct": 35,
+            "score": 42.1,
+            "er": 0.67
+          },
+          {
+            "ts": "2027-01-01 23:00 CET",
+            "level": "EXIT1b",
+            "reason": "Time stop: 8gg in BUY1",
+            "size_pct": 100,
+            "score": 40.3,
+            "er": 0.67
+          }
+        ],
+        "warning": null,
+        "kama": 160.949,
+        "k_pct": 1.23,
+        "weight_pct": 100.0,
+        "exit_level": "EXIT1b",
+        "exit_reason": "Time stop: 8gg in BUY1",
+        "exit_price": 162.93,
+        "final_gain_pct": -0.15,
+        "exit_date": "2027-01-01",
+        "exit_ts": "2027-01-01 23:00 CET"
       }
     ],
-    "cooldowns": {}
+    "cooldowns": {
+      "BTECH.MI": "2027-01-03"
+    }
   },
   "mobilita": {
     "positions": [
@@ -20735,7 +20750,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 22:08 CET",
         "peak_score": 49.0,
-        "days_in_buy1": 4,
+        "days_in_buy1": 5,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -25485,7 +25500,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 15:56 CET",
         "peak_score": 30.3,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": false,
@@ -30945,7 +30960,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 15:56 CET",
         "peak_score": 46.3,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "VERDE",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -40612,7 +40627,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 15:56 CET",
         "peak_score": 46.6,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
@@ -40682,7 +40697,7 @@
         "buy_level": "BUY1",
         "level_ts": "2026-12-30 15:56 CET",
         "peak_score": 48.1,
-        "days_in_buy1": 5,
+        "days_in_buy1": 6,
         "trend": "GRIGIO",
         "sar_bullish": true,
         "vortex_bullish": true,
